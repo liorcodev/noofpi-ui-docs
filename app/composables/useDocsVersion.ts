@@ -1,5 +1,6 @@
 // List versions newest-first; the first entry is treated as "latest".
 export const DOCS_VERSIONS = [
+  'v1.9.3',
   'v1.9.2',
   'v1.9.1',
   'v1.9.0',
