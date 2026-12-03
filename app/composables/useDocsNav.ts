@@ -42,6 +42,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Introduction', slug: 'introduction' },
       { title: 'Installation', slug: 'installation' },
       { title: 'Theming', slug: 'theming' },
+      {
+        title: 'Config Provider',
+        slug: 'config-provider',
+        versions: ['v1.11.0'],
+        added: '2026-12-03'
+      },
       { title: 'Icons', slug: 'icons' }
     ]
   },
