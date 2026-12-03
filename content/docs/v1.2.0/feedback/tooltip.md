@@ -65,3 +65,23 @@ within `maxWidth`.
 | --------- | --------------------------------------------- |
 | `default` | The element or control the tooltip describes. |
 | `content` | Custom tooltip content instead of `text`.     |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-tooltip`
+- `.n-tooltip-trigger`
+- `.n-tooltip-arrow`
+- `.n-tooltip-enter-active`
+- `.n-tooltip-leave-active`
+- `.n-tooltip-enter-from`
+- `.n-tooltip-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `neutral` `primary` `success` `secondary` `info` `warning` `error` |
+| `data-variant` | `soft` `solid` |
+| `data-placement` | `top` `bottom` `left` `right` |

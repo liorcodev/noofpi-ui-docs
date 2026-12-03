@@ -141,3 +141,22 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-tabs-pill-bg`        | Track color of the `pill` variant. Default `--ui-neutral-100`, dark `--ui-neutral-800`. |
 | `--n-tabs-pill-active-bg` | Background of the selected pill. Defaults to the 500 shade of `color`.                  |
 | `--n-tabs-pill-active-fg` | Text color of the selected pill. Default `#fff`.                                        |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-tabs`
+- `.n-tabs-list`
+- `.n-tabs-tab`
+- `.n-tabs-icon`
+- `.n-tabs-panel`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-orientation` | `vertical` `horizontal` |
+| `data-variant` | `line` `pill` |
+| `data-selected` | Present when set. |

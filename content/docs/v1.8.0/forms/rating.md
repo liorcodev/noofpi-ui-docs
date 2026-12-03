@@ -104,3 +104,23 @@ The star size is a CSS variable per size. Override them after the `noofpi-ui` im
 | `--n-rating-size-sm` | Star size of the `sm` rating. Defaults to `1rem`.   |
 | `--n-rating-size-md` | Star size of the `md` rating. Defaults to `1.5rem`. |
 | `--n-rating-size-lg` | Star size of the `lg` rating. Defaults to `2rem`.   |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-rating`
+- `.n-rating-item`
+- `.n-rating-filled`
+- `.n-rating-empty`
+- `.n-rating-icon`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-size` | `sm` `lg` |
+| `data-interactive` | Present when set. |
+| `data-disabled` | Present when set. |
+| `data-invalid` | Present when set. |

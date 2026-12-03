@@ -77,3 +77,25 @@ trigger the `--n-input-*` tokens of [NInput](/docs/forms/input).
 | `--n-date-picker-bg`     | Popover background. Default `#fff`, neutral 900 in dark.     |
 | `--n-date-picker-border` | Popover border color.                                        |
 | `--n-date-picker-shadow` | Popover shadow.                                              |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-date-picker`
+- `.n-date-picker-trigger`
+- `.n-date-picker-icon`
+- `.n-date-picker-value`
+- `.n-date-picker-popover`
+- `.n-date-picker-enter-active`
+- `.n-date-picker-leave-active`
+- `.n-date-picker-enter-from`
+- `.n-date-picker-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-placeholder` | Present when set. |

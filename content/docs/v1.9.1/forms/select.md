@@ -125,3 +125,34 @@ the `--n-input-*` tokens of [NInput](/docs/forms/input).
 | `--n-select-muted`  | Color of descriptions. Default neutral 500, neutral 400 in dark.           |
 | `--n-select-hover`  | Background of the active option. Default neutral 100, neutral 800 in dark. |
 | `--n-select-shadow` | Shadow of the list.                                                        |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-select`
+- `.n-select-trigger`
+- `.n-select-value`
+- `.n-select-label`
+- `.n-select-icon`
+- `.n-select-chevron`
+- `.n-select-list`
+- `.n-select-option`
+- `.n-select-option-text`
+- `.n-select-description`
+- `.n-select-check`
+- `.n-select-enter-active`
+- `.n-select-leave-active`
+- `.n-select-enter-from`
+- `.n-select-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-disabled` | Present when set. |
+| `data-placeholder` | Present when set. |
+| `data-badges` | Present when set. |
+| `data-active` | Present when set. |

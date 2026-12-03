@@ -94,3 +94,29 @@ Override the tokens after the `noofpi-ui` import. The color tokens (`--n-calenda
 | `--n-calendar-range`       | Background of the range band.                    |
 | `--n-calendar-selected-bg` | Background of a selected day.                    |
 | `--n-calendar-selected-fg` | Text color of a selected day.                    |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-calendar`
+- `.n-calendar-header`
+- `.n-calendar-nav`
+- `.n-calendar-title`
+- `.n-calendar-grid`
+- `.n-calendar-weekday`
+- `.n-calendar-cell`
+- `.n-calendar-day`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-disabled` | Present when set. |
+| `data-in-range` | Present when set. |
+| `data-range-start` | Present when set. |
+| `data-range-end` | Present when set. |
+| `data-selected` | Present when set. |
+| `data-today` | Present when set. |
+| `data-outside` | Present when set. |

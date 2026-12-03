@@ -292,3 +292,56 @@ there and not on `:root`. Use the `color` prop when it is enough.
 | `--n-chat-mine-bg` | Background of your bubbles. Defaults to the 600 shade of `color`. For `neutral` it is `var(--n-c-900)`, and `var(--n-c-100)` in dark mode. |
 | `--n-chat-mine-fg` | Text color of your bubbles. Defaults to `#fff`. For `neutral` in dark mode it is `var(--n-c-900)`.                                         |
 | `--n-chat-accent`  | Color of the focus ring and of the read status. Defaults to the 600 shade of `color`, and the 400 shade in dark mode.                      |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-chat`
+- `.n-chat-header`
+- `.n-chat-title`
+- `.n-chat-thread`
+- `.n-chat-scroller`
+- `.n-chat-loading`
+- `.n-chat-spinner`
+- `.n-chat-empty`
+- `.n-chat-empty-icon`
+- `.n-chat-list`
+- `.n-chat-date`
+- `.n-chat-message`
+- `.n-chat-avatar`
+- `.n-chat-stack`
+- `.n-chat-name`
+- `.n-chat-bubble`
+- `.n-chat-text`
+- `.n-chat-dots`
+- `.n-chat-sr`
+- `.n-chat-attachments`
+- `.n-chat-attachment`
+- `.n-chat-attachment-image`
+- `.n-chat-attachment-icon`
+- `.n-chat-attachment-name`
+- `.n-chat-attachment-size`
+- `.n-chat-meta`
+- `.n-chat-status`
+- `.n-chat-status-icon`
+- `.n-chat-retry`
+- `.n-chat-typing`
+- `.n-chat-jump`
+- `.n-chat-composer`
+- `.n-chat-staged`
+- `.n-chat-staged-item`
+- `.n-chat-composer-row`
+- `.n-chat-input`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `neutral` `primary` `success` `secondary` `info` `warning` `error` |
+| `data-mine` | Present when set. |
+| `data-grouped` | Present when set. |
+| `data-position` | `first` `middle` `last` |
+| `data-status` | `error` `read` |
+| `data-streaming` | Present when set. |
+| `data-image` | Present when set. |

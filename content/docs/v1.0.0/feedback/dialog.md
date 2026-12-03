@@ -61,3 +61,28 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-dialog-fg`       | Text color.                                                   |
 | `--n-dialog-muted`    | Color of the description.                                     |
 | `--n-dialog-shadow`   | Panel shadow.                                                 |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-dialog`
+- `.n-dialog-panel`
+- `.n-dialog-header`
+- `.n-dialog-heading`
+- `.n-dialog-title`
+- `.n-dialog-description`
+- `.n-dialog-close`
+- `.n-dialog-body`
+- `.n-dialog-footer`
+- `.n-dialog-enter-active`
+- `.n-dialog-leave-active`
+- `.n-dialog-enter-from`
+- `.n-dialog-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-placement` | `top` `bottom` `start` `end` |
+| `data-size` | `sm` `md` `lg` `xl` `full` |

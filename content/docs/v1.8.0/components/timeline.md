@@ -92,3 +92,25 @@ The size of the indicators and the colors are CSS variables. Override them after
 | `--n-timeline-fg`            | Text color. Defaults to `var(--ui-neutral-900)`, and `var(--ui-neutral-50)` in dark mode. |
 | `--n-timeline-muted`         | Color of the date and the description. Defaults to `var(--ui-neutral-500)`, and `var(--ui-neutral-400)` in dark mode. |
 | `--n-timeline-line`          | Color of the connector lines. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-timeline`
+- `.n-timeline-item`
+- `.n-timeline-rail`
+- `.n-timeline-indicator`
+- `.n-timeline-connector`
+- `.n-timeline-content`
+- `.n-timeline-date`
+- `.n-timeline-title`
+- `.n-timeline-description`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-orientation` | `vertical` `horizontal` |
+| `data-size` | `md` `sm` `lg` |
+| `data-icon` | Present when set. |

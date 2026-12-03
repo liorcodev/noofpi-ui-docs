@@ -116,3 +116,37 @@ The popover and the checkerboard behind a transparent color are CSS variables. O
 | `--n-color-picker-shadow`    | Popover shadow.                                                                     |
 | `--n-color-picker-checker-a` | First checkerboard color. Defaults to `#d4d4d4`, and `#52525b` in dark mode.        |
 | `--n-color-picker-checker-b` | Second checkerboard color. Defaults to `#fff`, and `#27272a` in dark mode.          |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-color-picker`
+- `.n-color-picker-trigger`
+- `.n-color-picker-preview`
+- `.n-color-picker-value`
+- `.n-color-picker-popover`
+- `.n-color-picker-swatch`
+- `.n-color-picker-enter-active`
+- `.n-color-picker-leave-active`
+- `.n-color-picker-enter-from`
+- `.n-color-picker-leave-to`
+- `.n-color-picker-panel`
+- `.n-color-picker-area`
+- `.n-color-picker-handle`
+- `.n-color-picker-range`
+- `.n-color-picker-hue`
+- `.n-color-picker-alpha`
+- `.n-color-picker-text`
+- `.n-color-picker-swatches`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-inline` | Present when set. |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-disabled` | Present when set. |
+| `data-placeholder` | Present when set. |
+| `data-empty` | Present when set. |

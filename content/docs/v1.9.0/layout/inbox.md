@@ -120,3 +120,41 @@ The pane sizes and colors are CSS variables. Override them after the `noofpi-ui`
 | `--n-inbox-duration`   | Duration of the opening and closing. Defaults to `0.3s`.                                 |
 | `--n-inbox-bg`         | Background of the panes. White in light mode, `--ui-neutral-950` in dark mode.           |
 | `--n-inbox-border`     | Color of the borders. `--ui-neutral-200` in light mode, `--ui-neutral-800` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-inbox`
+- `.n-inbox-body`
+- `.n-inbox-rail`
+- `.n-inbox-rail-inner`
+- `.n-inbox-rail-top`
+- `.n-inbox-rail-header`
+- `.n-inbox-rail-content`
+- `.n-inbox-rail-footer`
+- `.n-inbox-list`
+- `.n-inbox-list-inner`
+- `.n-inbox-list-header`
+- `.n-inbox-rail-show`
+- `.n-inbox-list-header-content`
+- `.n-inbox-list-content`
+- `.n-inbox-reader`
+- `.n-inbox-reader-inner`
+- `.n-inbox-reader-top`
+- `.n-inbox-back`
+- `.n-inbox-reader-header`
+- `.n-inbox-expand`
+- `.n-inbox-close`
+- `.n-inbox-reader-content`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-breakpoint` | `sm` `md` `lg` `xl` |
+| `data-rail-breakpoint` | `sm` `md` `lg` `xl` |
+| `data-border` | Present when set. |
+| `data-open` | Present when set. |
+| `data-expanded` | Present when set. |
+| `data-rail-closed` | Present when set. |

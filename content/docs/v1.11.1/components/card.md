@@ -131,3 +131,29 @@ tile.
 | `--n-stat-value-fs`  | Font size of the value. The default is `1.875rem`.               |
 | `--n-stat-value-lh`  | Line height of the value. The default is `2.25rem`.              |
 | `--n-stat-desc-fs`   | Font size of the description. The default is `0.875rem`.         |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-card`
+- `.n-stat`
+- `.n-card-media`
+- `.n-card-header`
+- `.n-card-body`
+- `.n-card-footer`
+- `.n-stat-head`
+- `.n-stat-label`
+- `.n-stat-icon`
+- `.n-stat-value`
+- `.n-stat-description`
+- `.n-stat-trend`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-variant` | `outline` `solid` `soft` `subtle` |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-trend` | `up` `down` |

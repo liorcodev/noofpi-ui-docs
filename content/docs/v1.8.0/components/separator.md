@@ -72,3 +72,19 @@ The colors are CSS variables. Override them after the `noofpi-ui` import.
 | ---------------------- | --------------------------------------------------------------------------------------------------- |
 | `--n-separator-color`  | Color of the line. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode.   |
 | `--n-separator-fg`     | Color of the label. Defaults to `var(--ui-neutral-500)`, and `var(--ui-neutral-400)` in dark mode.  |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-separator`
+- `.n-separator-label`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-orientation` | `horizontal` `vertical` |
+| `data-align` | `start` `end` |
+| `data-variant` | `dashed` `dotted` |
+| `data-labeled` | Present when set. |

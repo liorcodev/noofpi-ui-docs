@@ -55,3 +55,16 @@ Attributes fall through to the element, so `id="main"` makes a skip link target.
 | `--n-main-max-w` | Maximum content width with `container`. Default `80rem`. |
 | `--n-main-px`    | Horizontal padding with `container`. Default `1.5rem`.   |
 | `--n-main-py`    | Vertical padding. Default `0`.                           |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-main`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-container` | Present when set. |

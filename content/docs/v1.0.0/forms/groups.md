@@ -73,3 +73,14 @@ Both components share these props. `color`, `size`, `variant` and `checkedVarian
 | `value`       | `unknown` | The value added to or selected in the `v-model`.      |
 | `description` | `string`  | Text under the label, ignored with `buttons`.         |
 | `disabled`    | `boolean` | Disables this option.                                 |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-choice-group`
+- `.n-choice`
+- `.n-choice-description`
+- `.n-checkbox`
+- `.n-checkbox-input`
+- `.n-checkbox-label`

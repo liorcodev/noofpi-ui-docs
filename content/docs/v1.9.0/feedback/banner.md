@@ -155,3 +155,35 @@ The padding and the stacking order are CSS variables. Override them after the `n
 | `--n-banner-px`  | Horizontal padding. Defaults to `1rem`.                                    |
 | `--n-banner-py`  | Vertical padding at the `md` size. Defaults to `0.625rem`.                 |
 | `--n-banner-z`   | The `z-index` of a `sticky` or `fixed` banner. Defaults to `40`.           |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-banner`
+- `.n-banner-inner`
+- `.n-banner-content`
+- `.n-banner-icon`
+- `.n-banner-message`
+- `.n-banner-link`
+- `.n-banner-title`
+- `.n-banner-description`
+- `.n-banner-link-icon`
+- `.n-banner-actions`
+- `.n-banner-close`
+- `.n-banner-enter-active`
+- `.n-banner-leave-active`
+- `.n-banner-enter-from`
+- `.n-banner-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `solid` `outline` `soft` `subtle` |
+| `data-color` | `neutral` `primary` `success` `secondary` `info` `warning` `error` |
+| `data-position` | `sticky` `fixed` |
+| `data-placement` | `top` `bottom` |
+| `data-align` | `center` `start` |
+| `data-size` | `sm` `lg` |
+| `data-closable` | Present when set. |

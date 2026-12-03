@@ -74,3 +74,32 @@ The list is teleported to the `body` and positioned next to the field, so a cont
 ## Theming
 
 The list uses the `--n-select-*` variables of [NSelect](/docs/forms/select#theming) and the field the `--n-input-*` tokens of [NInput](/docs/forms/input), and `size="sm"` and `size="lg"` use their `-sm` and `-lg` variants (`--n-input-h-sm`, `--n-input-h-lg`, `--n-input-px-sm`, `--n-input-px-lg`, `--n-input-fs-sm` and `--n-input-fs-lg`). Its `--n-select-z` defaults to `75`, so the list opens above an `NDialog`, `NDrawer` and `NPopover`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-combobox`
+- `.n-select`
+- `.n-combobox-control`
+- `.n-combobox-input`
+- `.n-combobox-clear`
+- `.n-select-chevron`
+- `.n-select-list`
+- `.n-select-option`
+- `.n-select-icon`
+- `.n-select-option-text`
+- `.n-select-label`
+- `.n-select-description`
+- `.n-select-check`
+- `.n-combobox-empty`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-disabled` | Present when set. |
+| `data-invalid` | Present when set. |
+| `data-active` | Present when set. |

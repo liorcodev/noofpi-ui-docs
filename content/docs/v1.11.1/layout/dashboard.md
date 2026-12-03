@@ -130,3 +130,34 @@ The size of the sidebar links follows its `size` (`sm`, `md` or `lg`). Its token
 | `--n-sidebar-collapsed-w` | Width of the collapsed rail. Default `4rem`.                           |
 | `--n-sidebar-bg`          | Sidebar background. Default `#fff`, `--ui-neutral-950` in dark mode.   |
 | `--n-sidebar-border`      | Sidebar border color. Default `--ui-neutral-200`, `--ui-neutral-800` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-dashboard`
+- `.n-sidebar`
+- `.n-dashboard-body`
+- `.n-dashboard-sidebar`
+- `.n-dashboard-backdrop`
+- `.n-dashboard-main`
+- `.n-sidebar-header`
+- `.n-sidebar-content`
+- `.n-sidebar-group`
+- `.n-sidebar-group-label`
+- `.n-sidebar-link`
+- `.n-sidebar-initial`
+- `.n-sidebar-label`
+- `.n-sidebar-footer`
+- `.n-sidebar-collapse`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-breakpoint` | `sm` `md` `lg` `xl` |
+| `data-open` | Present when set. |
+| `data-active` | Present when set. |
+| `data-border` | Present when set. |
+| `data-collapsed` | Present when set. |

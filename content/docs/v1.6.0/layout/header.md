@@ -142,3 +142,36 @@ Any [NButton](/docs/components/button) prop, plus:
 | `--n-header-bg`                   | Background. Default `#fff`, `--ui-neutral-950` in dark mode. |
 | `--n-header-border`               | Border color. Default `--ui-neutral-200`, `--ui-neutral-800` in dark mode. |
 | `--n-header-shadow-{sm,md,lg,xl}` | The box shadows of each `shadow` size.                       |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-header`
+- `.n-header-bar`
+- `.n-header-brand`
+- `.n-header-logo`
+- `.n-header-title`
+- `.n-header-nav`
+- `.n-header-link`
+- `.n-header-right`
+- `.n-header-toggle`
+- `.n-header-sidebar-toggle`
+- `.n-header-panel`
+- `.n-header-panel-nav`
+- `.n-header-panel-enter-active`
+- `.n-header-panel-leave-active`
+- `.n-header-panel-enter-from`
+- `.n-header-panel-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-shadow` | `sm` `md` `lg` `xl` |
+| `data-sticky` | Present when set. |
+| `data-border` | Present when set. |
+| `data-container` | Present when set. |
+| `data-breakpoint` | `sm` `md` `lg` `xl` |
+| `data-nav-align` | `center` `right` |
+| `data-active` | Present when set. |

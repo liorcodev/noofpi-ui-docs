@@ -146,3 +146,45 @@ Any [NButton](/docs/components/button) prop, plus:
 | `--n-header-bg`                   | Background. Default `#fff`, `--ui-neutral-950` in dark mode. |
 | `--n-header-border`               | Border color. Default `--ui-neutral-200`, `--ui-neutral-800` in dark mode. |
 | `--n-header-shadow-{sm,md,lg,xl}` | The box shadows of each `shadow` size.                       |
+
+## CSS classes
+
+The variables above cover sizes, the background and the border. For anything else, such as colors, gaps or spacing, target the classes with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS wins without `!important`.
+
+```css
+.n-header .n-header-right {
+  gap: 1rem;
+}
+
+.n-header .n-header-link:hover {
+  color: var(--color-theme-secondary-500);
+}
+```
+
+| Class                                    | Element                                                                                                            |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `.n-header`                              | The `header` root. Carries the `data-*` attributes below.                                                           |
+| `.n-header-bar`                          | The flex row holding the logo, navigation and right side. Sets the `1.5rem` gap, the height and the horizontal padding. |
+| `.n-header-brand`                        | The link around the `logo` and `title`, rendered when `title` or `logo` is set.                                     |
+| `.n-header-logo`                         | The logo icon.                                                                                                      |
+| `.n-header-title`                        | The `title` text.                                                                                                   |
+| `.n-header-nav`                          | The `nav` with the links in the bar. Hidden below the `breakpoint`. Gap `0.25rem`.                                  |
+| `.n-header-link`                         | A navigation link, in the bar and in the mobile menu. Add it to your own links in the `nav` slot to get the same style. |
+| `.n-header-right`                        | The wrapper of the `buttons` or the `right` slot. Gap `0.5rem`.                                                     |
+| `.n-header-toggle`                       | The hamburger button of the mobile menu.                                                                            |
+| `.n-header-sidebar-toggle`               | The sidebar button, shown inside an `NDashboard`.                                                                   |
+| `.n-header-panel`                        | The mobile menu panel below the bar.                                                                                |
+| `.n-header-panel-nav`                    | The `nav` with the links inside the mobile menu panel.                                                              |
+| `.n-header-panel-enter-active` `.n-header-panel-leave-active` `.n-header-panel-enter-from` `.n-header-panel-leave-to` | The classes of the panel open and close transition. |
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute                                   | On              | Value                                                           |
+| ------------------------------------------- | --------------- | --------------------------------------------------------------- |
+| `data-size`                                 | `.n-header`     | `sm`, `md` or `lg`.                                             |
+| `data-shadow`                               | `.n-header`     | `none`, `sm`, `md`, `lg` or `xl`. `scroll` resolves to `md` or `none`. |
+| `data-nav-align`                            | `.n-header`     | `left`, `center` or `right`.                                    |
+| `data-breakpoint`                           | `.n-header`     | `sm`, `md`, `lg` or `xl`.                                       |
+| `data-sticky` `data-border` `data-container` `data-open` `data-sidebar` | `.n-header` | Present when `sticky`, `border`, `container`, the mobile menu is open, or the header is inside an `NDashboard` with a sidebar. |
+| `data-active`, `aria-current="page"`        | `.n-header-link` | The current page. A router component such as `NoofpiLink` sets only `aria-current`. |
+| `aria-disabled="true"`                      | `.n-header-link` | A `disabled` item.                                              |

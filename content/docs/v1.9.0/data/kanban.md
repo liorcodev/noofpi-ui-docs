@@ -173,3 +173,46 @@ The board is styled with CSS variables. Override them after the `noofpi-ui` impo
 | `--n-kanban-card-bg`         | Card background. Defaults to `#fff`, and `--ui-neutral-800` in dark.                 |
 | `--n-kanban-card-border`     | Card border. Defaults to `--ui-neutral-200`, and `--ui-neutral-700` in dark.         |
 | `--n-kanban-accent`          | The color of the drop target, the drop indicator and the focus ring. Defaults to `--ui-primary-500`, and `--ui-primary-400` in dark. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-kanban`
+- `.n-kanban-handle`
+- `.n-kanban-column`
+- `.n-kanban-body`
+- `.n-kanban-scroller`
+- `.n-kanban-header`
+- `.n-kanban-dot`
+- `.n-kanban-title`
+- `.n-kanban-count`
+- `.n-kanban-list`
+- `.n-kanban-indicator`
+- `.n-kanban-card`
+- `.n-kanban-handle-icon`
+- `.n-kanban-card-body`
+- `.n-kanban-empty`
+- `.n-kanban-footer`
+- `.n-kanban-ghost`
+- `.n-kanban-sr`
+- `.n-kanban-card-badge`
+- `.n-kanban-card-title`
+- `.n-kanban-card-text`
+- `.n-kanban-card-meta`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-dragging` | Present when set. |
+| `data-variant` | `outline` |
+| `data-size` | `sm` `lg` |
+| `data-disabled` | Present when set. |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-exceeded` | Present when set. |
+| `data-over` | Present when set. |
+| `data-refused` | Present when set. |
+| `data-draggable` | Present when set. |
+| `data-lifted` | Present when set. |
+| `data-ghost` | Present when set. |

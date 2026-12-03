@@ -53,3 +53,20 @@ Override the tokens after the `noofpi-ui` import.
 | -------------------------- | ------------------------------------------------- |
 | `--n-loading-indicator-h`  | Thickness of the bar. Default `3px`.              |
 | `--n-loading-indicator-z`  | `z-index` of the bar. Default `100`.              |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-loading-indicator`
+- `.n-loading-indicator-bar`
+- `.n-loading-indicator-leave-active`
+- `.n-loading-indicator-enter-active`
+- `.n-loading-indicator-enter-from`
+- `.n-loading-indicator-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `info` `warning` `error` |

@@ -95,3 +95,7 @@ Other props, such as `color`, `size`, `shape`, `block` and `disabled`, and attri
 | Name     | Description                          |
 | -------- | ------------------------------------ |
 | `copy()` | Copies `text`, as a click does.      |
+
+## CSS classes
+
+`NCopyButton` renders an `NButton`, so it has no classes of its own. Style it with the [NButton classes](/docs/components/button#css-classes).

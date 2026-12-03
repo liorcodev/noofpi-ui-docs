@@ -81,3 +81,20 @@ Sizes and colors are CSS variables. Override them after the `noofpi-ui` import. 
 | `--n-pagination-hover`       | Background of a hovered button.                                                           |
 | `--n-pagination-active-bg`   | Background of the current page.                                                           |
 | `--n-pagination-active-fg`   | Text color of the current page.                                                           |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-pagination`
+- `.n-pagination-list`
+- `.n-pagination-item`
+- `.n-pagination-gap`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `md` `sm` `lg` |
+| `data-disabled` | Present when set. |
+| `data-active` | Present when set. |

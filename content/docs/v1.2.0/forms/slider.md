@@ -85,3 +85,21 @@ The track and the thumb are CSS variables per size. Override them after the `noo
 | `--n-slider-thumb-md` | Thumb size of the `md` slider. Defaults to `1.125rem`.                                                      |
 | `--n-slider-thumb-lg` | Thumb size of the `lg` slider. Defaults to `1.375rem`.                                                      |
 | `--n-slider-track`    | Color of the unfilled track. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-slider`
+- `.n-slider-head`
+- `.n-slider-label`
+- `.n-slider-value`
+- `.n-slider-input`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-size` | `sm` `lg` |
+| `data-disabled` | Present when set. |

@@ -71,3 +71,18 @@ The height is a CSS variable per size. Override it after the `noofpi-ui` import.
 | `--n-switch-h-md` | Height of the `md` switch. Defaults to `1.25rem`.                                   |
 | `--n-switch-h-lg` | Height of the `lg` switch. Defaults to `1.5rem`.                                    |
 | `--n-switch-off`  | Track color when off. Defaults to `var(--ui-neutral-300)`, and `var(--ui-neutral-700)` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-switch`
+- `.n-switch-input`
+- `.n-switch-label`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `info` `warning` `error` |
+| `data-size` | `sm` `lg` |

@@ -127,3 +127,59 @@ A folder without `children` is loaded by `loadChildren` the first time it is ope
 | `--n-file-explorer-hover` | Background of a hovered item.                           |
 | `--n-file-explorer-selected` | Background of a selected item.                       |
 | `--n-file-explorer-drop`  | Highlight of a folder that accepts a drop.              |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-file-explorer`
+- `.n-file-explorer-rename`
+- `.n-file-explorer-item`
+- `.n-tree-row`
+- `.n-file-explorer-nav`
+- `.n-file-explorer-nav-title`
+- `.n-file-explorer-root`
+- `.n-file-explorer-main`
+- `.n-file-explorer-toolbar`
+- `.n-file-explorer-crumbs`
+- `.n-file-explorer-crumb`
+- `.n-file-explorer-crumb-separator`
+- `.n-file-explorer-tools`
+- `.n-file-explorer-sort`
+- `.n-file-explorer-views`
+- `.n-file-explorer-search`
+- `.n-file-explorer-selection`
+- `.n-file-explorer-selection-count`
+- `.n-file-explorer-body`
+- `.n-file-explorer-state`
+- `.n-file-explorer-spinner`
+- `.n-file-explorer-items`
+- `.n-file-explorer-head`
+- `.n-file-explorer-sort-button`
+- `.n-file-explorer-sr`
+- `.n-file-explorer-name`
+- `.n-file-explorer-icon`
+- `.n-file-explorer-copy`
+- `.n-file-explorer-error`
+- `.n-file-explorer-size`
+- `.n-file-explorer-modified`
+- `.n-file-explorer-actions`
+- `.n-file-explorer-label`
+- `.n-file-explorer-description`
+- `.n-file-explorer-empty`
+- `.n-file-explorer-sub`
+- `.n-file-explorer-footer`
+- `.n-file-explorer-hint`
+- `.n-file-explorer-upload-input`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-view` | `grid` |
+| `data-selecting` | Present when set. |
+| `data-disabled` | Present when set. |
+| `data-drop` | Present when set. |
+| `data-folder` | Present when set. |
+| `data-selected` | Present when set. |
+| `data-cut` | Present when set. |

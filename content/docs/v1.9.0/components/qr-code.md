@@ -150,3 +150,16 @@ props take precedence.
 | `--n-qr-code-fg`          | The color of the modules. Defaults to `#0a0a0a`.           |
 | `--n-qr-code-bg`          | The color of the plate. Defaults to `#ffffff`.             |
 | `--n-qr-code-logo-radius` | The corner radius of the logo area. Defaults to `0.25rem`. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-qr-code`
+- `.n-qr-code-figure`
+- `.n-qr-code-svg`
+- `.n-qr-code-plate`
+- `.n-qr-code-modules`
+- `.n-qr-code-logo`
+- `.n-qr-code-logo-image`
+- `.n-qr-code-download`

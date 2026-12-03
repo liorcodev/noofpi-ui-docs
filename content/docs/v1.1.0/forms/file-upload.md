@@ -49,3 +49,30 @@ in bytes per file, and `maxFiles` applies when `multiple` is enabled. Rejected f
 | ---------- | ------------------------------ | ----------------------------------- |
 | `dropzone` | -                              | Replaces the complete drop target.  |
 | `file`     | `file`, `index`, `remove`      | Replaces one selected-file row.     |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-file-upload`
+- `.n-file-upload-input`
+- `.n-file-upload-dropzone`
+- `.n-file-upload-icon-wrap`
+- `.n-file-upload-icon`
+- `.n-file-upload-copy`
+- `.n-file-upload-description`
+- `.n-file-upload-error`
+- `.n-file-upload-list`
+- `.n-file-upload-file`
+- `.n-file-upload-file-icon`
+- `.n-file-upload-file-copy`
+- `.n-file-upload-file-name`
+- `.n-file-upload-file-size`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-disabled` | Present when set. |
+| `data-dragging` | Present when set. |
+| `data-invalid` | Present when set. |

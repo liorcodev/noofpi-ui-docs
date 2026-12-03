@@ -84,3 +84,17 @@ Native events such as `focus` and `blur` are listeners on the `<textarea>`.
 | `--n-input-h`  | Minimum height of the field. Default `2.5rem`.             |
 | `--n-input-px` | Horizontal padding. Default `0.75rem`.                     |
 | `--n-input-fs` | Font size. Default `0.875rem`.                             |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-textarea`
+- `.n-textarea-wrap`
+- `.n-textarea-counter`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-autoresize` | Present when set. |

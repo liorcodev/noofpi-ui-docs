@@ -142,3 +142,20 @@ The field uses the same size tokens as `NInput`. Override them after the `noofpi
 | `--n-input-fs` | Font size. Default `0.875rem`.                                    |
 
 `size="sm"` and `size="lg"` set `--n-input-h`, `--n-input-px` and `--n-input-fs` on the field from `--n-input-h-sm`, `--n-input-h-lg`, `--n-input-px-sm`, `--n-input-px-lg`, `--n-input-fs-sm` and `--n-input-fs-lg`. Their defaults are `2rem`, `3rem`, `0.625rem`, `1rem`, `0.8125rem` and `1rem`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-tags-input`
+- `.n-tags`
+- `.n-tags-tag`
+- `.n-tags-remove`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-disabled` | Present when set. |
+| `data-invalid` | Present when set. |

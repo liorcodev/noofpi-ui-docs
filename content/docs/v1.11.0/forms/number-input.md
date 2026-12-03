@@ -93,3 +93,19 @@ The height and font size follow the input tokens from [NFormField and NInput](/d
 | `--n-input-fs` | Font size. Default `0.875rem`.                                    |
 
 `size="sm"` and `size="lg"` set `--n-input-h`, `--n-input-px` and `--n-input-fs` on the field from `--n-input-h-sm`, `--n-input-h-lg`, `--n-input-px-sm`, `--n-input-px-lg`, `--n-input-fs-sm` and `--n-input-fs-lg`. Their defaults are `2rem`, `3rem`, `0.625rem`, `1rem`, `0.8125rem` and `1rem`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-number-input`
+- `.n-number`
+- `.n-number-button`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-invalid` | Present when set. |
+| `data-disabled` | Present when set. |

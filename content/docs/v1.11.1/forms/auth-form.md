@@ -128,3 +128,18 @@ The eye button of a `revealable` field is named "Show password" or "Hide passwor
 ## Styling
 
 `NAuthForm` has no CSS variables. Style it with the `n-auth`, `n-auth-header`, `n-auth-title`, `n-auth-providers`, `n-auth-separator`, `n-auth-alert` and `n-auth-footer` classes, or put utilities on the element, for example `class="max-w-md"`. The form is `24rem` wide at most.
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-auth`
+- `.n-auth-header`
+- `.n-auth-icon`
+- `.n-auth-title`
+- `.n-auth-description`
+- `.n-auth-providers`
+- `.n-auth-separator`
+- `.n-auth-reveal`
+- `.n-auth-alert`
+- `.n-auth-footer`

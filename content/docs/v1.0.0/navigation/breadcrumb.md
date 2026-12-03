@@ -85,3 +85,22 @@ Colors are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-breadcrumb-hover`     | Color of a hovered link.          |
 | `--n-breadcrumb-current`   | Color of the current page.        |
 | `--n-breadcrumb-separator` | Color of the separators.          |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-breadcrumb`
+- `.n-breadcrumb-list`
+- `.n-breadcrumb-separator`
+- `.n-breadcrumb-ellipsis`
+- `.n-breadcrumb-sr`
+- `.n-breadcrumb-entry`
+- `.n-breadcrumb-item`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-current` | Present when set. |

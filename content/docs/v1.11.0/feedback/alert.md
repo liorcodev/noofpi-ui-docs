@@ -110,3 +110,23 @@ Padding, font size and line height are CSS variables. Override them after the `n
 | `--n-alert-py-sm` `--n-alert-py-lg`   | Vertical padding for `sm` and `lg`. Default `0.625rem` and `1.125rem`. |
 | `--n-alert-fs-sm` `--n-alert-fs-lg`   | Font size for `sm` and `lg`. Default `0.8125rem` and `1rem`.         |
 | `--n-alert-lh-sm` `--n-alert-lh-lg`   | Line height for `sm` and `lg`. Default `1.125rem` and `1.5rem`.      |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-alert`
+- `.n-alert-icon`
+- `.n-alert-body`
+- `.n-alert-title`
+- `.n-alert-description`
+- `.n-alert-actions`
+- `.n-alert-close`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-variant` | `solid` `outline` `soft` `subtle` |
+| `data-color` | `neutral` `primary` `success` `secondary` `info` `warning` `error` |

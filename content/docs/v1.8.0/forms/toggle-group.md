@@ -134,3 +134,19 @@ The border, its background and the invalid color are CSS variables. Override the
 | `--n-toggle-group-border`  | Color of the border. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode. |
 | `--n-toggle-group-bg`      | Background of the group. Defaults to `transparent`.                                           |
 | `--n-toggle-group-invalid` | Border color of an invalid group. Defaults to `var(--ui-error-500)`, and `var(--ui-error-400)` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-toggle-group`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-orientation` | `vertical` |
+| `data-shape` | `square` `pill` `circle` |
+| `data-bordered` | Present when set. |
+| `data-block` | Present when set. |
+| `data-invalid` | Present when set. |

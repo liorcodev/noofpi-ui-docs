@@ -46,3 +46,13 @@ Override the tokens after the `noofpi-ui` import.
 | -------------------------- | ------------------------------------------------------------- |
 | `--n-scroll-to-top-inset`  | Distance from the bottom and end edges of the viewport. Default `1.5rem`. |
 | `--n-scroll-to-top-z`      | `z-index` of the button. Default `50`.                        |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-scroll-to-top`
+- `.n-scroll-to-top-enter-active`
+- `.n-scroll-to-top-leave-active`
+- `.n-scroll-to-top-enter-from`
+- `.n-scroll-to-top-leave-to`

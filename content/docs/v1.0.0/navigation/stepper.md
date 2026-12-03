@@ -78,3 +78,24 @@ Sizes and colors are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-stepper-upcoming-bg`      | Background of an upcoming circle.                                                        |
 | `--n-stepper-active-bg`        | Background of the current and completed circles, and of the line after a completed one.  |
 | `--n-stepper-active-fg`        | Color of the number or icon on them.                                                     |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-stepper`
+- `.n-stepper-step`
+- `.n-stepper-trigger`
+- `.n-stepper-indicator`
+- `.n-stepper-text`
+- `.n-stepper-title`
+- `.n-stepper-description`
+- `.n-stepper-separator`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-orientation` | `horizontal` `vertical` |
+| `data-size` | `md` `sm` `lg` |
+| `data-state` | `current` `complete` `upcoming` |

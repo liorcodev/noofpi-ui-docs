@@ -106,3 +106,33 @@ Any [NButton](/docs/components/button) prop, plus `to` (renders the button as `l
 | `--n-footer-py`     | Vertical padding of the main area. Default `3rem`.                                   |
 | `--n-footer-bg`     | Background. Default `#fff`, `--ui-neutral-950` in dark mode.                         |
 | `--n-footer-border` | Border color. Default `--ui-neutral-200`, `--ui-neutral-800` in dark mode.           |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-footer`
+- `.n-footer-main`
+- `.n-footer-brand-block`
+- `.n-footer-brand`
+- `.n-footer-logo`
+- `.n-footer-title`
+- `.n-footer-description`
+- `.n-footer-buttons`
+- `.n-footer-columns`
+- `.n-footer-column`
+- `.n-footer-column-title`
+- `.n-footer-link`
+- `.n-footer-bottom`
+- `.n-footer-bottom-inner`
+- `.n-footer-copyright`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-brand-align` | `right` |
+| `data-copyright-align` | `center` `right` |
+| `data-border` | Present when set. |
+| `data-container` | Present when set. |
+| `data-active` | Present when set. |

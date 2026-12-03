@@ -69,3 +69,23 @@ The panel uses the [NMenu](/docs/navigation/menu#theming) tokens, plus two of it
 | `--n-context-menu-z`       | `z-index` of the open menu. Default `80`.           |
 | `--n-menu-fs` `--n-menu-py` `--n-menu-px` `--n-menu-icon` | Font size, item padding and icon size, shared with [NMenu](/docs/navigation/menu#theming), with `-sm` and `-lg` variants for `size`. |
 | `--n-context-menu-origin`  | `transform-origin` of the open animation. Default `left top`. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-context-menu`
+- `.n-context-menu-panel`
+- `.n-menu-header`
+- `.n-menu-separator`
+- `.n-menu-label`
+- `.n-menu-label-text`
+- `.n-menu-label-description`
+- `.n-menu-item`
+- `.n-menu-icon`
+- `.n-menu-item-label`
+- `.n-menu-shortcut`
+- `.n-context-menu-enter-active`
+- `.n-context-menu-leave-active`
+- `.n-context-menu-enter-from`
+- `.n-context-menu-leave-to`

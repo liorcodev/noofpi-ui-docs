@@ -64,3 +64,18 @@ The color is a CSS variable. Override it after the `noofpi-ui` import.
 | Variable           | Description                                                                                       |
 | ------------------ | ------------------------------------------------------------------------------------------------- |
 | `--n-skeleton-bg`  | Color of the placeholder. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-skeleton`
+- `.n-skeleton-line`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-shape` | `rect` `circle` `text` |
+| `data-animated` | Present when set. |

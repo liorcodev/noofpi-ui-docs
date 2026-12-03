@@ -35,3 +35,22 @@ can provide an illustration instead of an icon. Add one or more `NButton` action
 | `title`   | Custom title instead of `title` prop.    |
 | `default` | Custom description content.              |
 | `actions` | Custom action layout.                    |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-empty-state`
+- `.n-empty-state-media`
+- `.n-empty-state-icon`
+- `.n-empty-state-heading`
+- `.n-empty-state-title`
+- `.n-empty-state-description`
+- `.n-empty-state-actions`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `success` `info` `warning` `error` `neutral` |
+| `data-size` | `sm` `lg` |

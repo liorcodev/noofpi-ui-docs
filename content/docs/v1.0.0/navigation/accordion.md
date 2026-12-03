@@ -101,3 +101,25 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-accordion-fg`     | Header text color. Default `--ui-neutral-900`, dark `--ui-neutral-50`.   |
 | `--n-accordion-muted`  | Color of icons, chevron and panel text. Default `--ui-neutral-500`, dark `--ui-neutral-400`. |
 | `--n-accordion-hover`  | Header hover background. Default `--ui-neutral-50`, dark `--ui-neutral-800`. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-accordion`
+- `.n-accordion-trigger`
+- `.n-accordion-item`
+- `.n-accordion-header`
+- `.n-accordion-icon`
+- `.n-accordion-label`
+- `.n-accordion-chevron`
+- `.n-accordion-panel`
+- `.n-accordion-panel-inner`
+- `.n-accordion-content`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `outline` |
+| `data-open` | Present when set. |

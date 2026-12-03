@@ -163,3 +163,43 @@ Colors, padding and font size are CSS variables. Override them after the `noofpi
 | `--n-table-hover`                 | Background of the row under the pointer.                              |
 
 `{size}` is one of `sm` `md` `lg`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-table`
+- `.n-table-stacked`
+- `.n-table-scroll`
+- `.n-table-el`
+- `.n-table-caption`
+- `.n-table-thead`
+- `.n-table-head`
+- `.n-table-sort`
+- `.n-table-sort-icon`
+- `.n-table-tbody`
+- `.n-table-row`
+- `.n-table-cell`
+- `.n-table-cell-content`
+- `.n-table-status`
+- `.n-table-status-content`
+- `.n-table-spinner`
+- `.n-spin`
+- `.n-table-footer`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `md` `sm` `lg` |
+| `data-border` | `sm` `md` `lg` `none` |
+| `data-striped` | Present when set. |
+| `data-hoverable` | Present when set. |
+| `data-clickable` | Present when set. |
+| `data-loading` | Present when set. |
+| `data-limited` | Present when set. |
+| `data-align` | `center` `end` |
+| `data-hide-below` | `sm` `md` `lg` `xl` |
+| `data-nowrap` | Present when set. |
+| `data-active` | Present when set. |
+| `data-label` | Present when set. |

@@ -111,3 +111,28 @@ Override the tokens on `:root` or on a single marquee after the `noofpi-ui` impo
 | `--n-marquee-fade`       | The width of the faded edges. The default is `12%`.                                                          |
 | `--n-marquee-muted`      | The opacity of muted items. The default is `0.8`.                                                            |
 | `--n-marquee-img-filter` | The filter of muted items. The default is `grayscale(0.5)`. Use `grayscale(1) invert(1)` for dark logos on a dark page. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-marquee`
+- `.n-marquee-size-lg`
+- `.n-marquee-track`
+- `.n-marquee-group`
+- `.n-marquee-item`
+- `.n-marquee-logo`
+- `.n-marquee-label`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-orientation` | `vertical` |
+| `data-reverse` | Present when set. |
+| `data-pause` | Present when set. |
+| `data-fade` | Present when set. |
+| `data-grayscale` | Present when set. |
+| `data-monochrome` | Present when set. |
+| `data-clone` | Present when set. |

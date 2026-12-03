@@ -128,3 +128,32 @@ The tree is a `role="tree"` named by `label`. `ArrowUp`, `ArrowDown`, `Home` and
 | `--n-tree-hover`     | Background of a hovered row.                          |
 | `--n-tree-selected`  | Background of a selected row.                         |
 | `--n-tree-selected-fg` | Text color of a selected row.                       |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-tree`
+- `.n-tree-row`
+- `.n-tree-node`
+- `.n-tree-branch`
+- `.n-tree-search`
+- `.n-tree-search-icon`
+- `.n-tree-search-input`
+- `.n-tree-empty`
+- `.n-tree-toggle`
+- `.n-tree-chevron`
+- `.n-tree-loader`
+- `.n-tree-toggle-placeholder`
+- `.n-tree-checkbox`
+- `.n-tree-icon`
+- `.n-tree-content`
+- `.n-tree-label`
+- `.n-tree-description`
+- `.n-tree-badge`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |

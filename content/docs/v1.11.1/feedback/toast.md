@@ -123,3 +123,29 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-toast-fg`     | Text color. Default `--ui-neutral-900`, dark `--ui-neutral-100`.               |
 | `--n-toast-muted`  | Color of the description. Default `--ui-neutral-500`, dark `--ui-neutral-400`. |
 | `--n-toast-shadow` | Shadow.                                                                        |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-toast`
+- `.n-toaster`
+- `.n-toast-icon`
+- `.n-toast-body`
+- `.n-toast-title`
+- `.n-toast-description`
+- `.n-toast-actions`
+- `.n-toast-close`
+- `.n-toaster-list`
+- `.n-toaster-enter-active`
+- `.n-toaster-leave-active`
+- `.n-toaster-move`
+- `.n-toaster-enter-from`
+- `.n-toaster-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-color` | `neutral` `success` `secondary` `info` `warning` `error` |

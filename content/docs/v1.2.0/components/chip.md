@@ -94,3 +94,21 @@ Dot sizes are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-chip-size-{size}` | Dot size, and the font size of the text. `md` is `0.75rem`, `xxs` is `0.375rem`. |
 
 `{size}` is one of `xxs` `xs` `sm` `md` `lg` `xl` `xxl`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-chip`
+- `.n-chip-badge`
+- `.n-chip-text`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-size` | `xxs` `xs` `sm` `md` `lg` `xl` `xxl` |
+| `data-text` | Present when set. |
+| `data-position` | `top-right` `top-left` `bottom-right` `bottom-left` |
+| `data-inset` | Present when set. |

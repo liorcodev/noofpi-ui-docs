@@ -126,3 +126,32 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-menu-muted`   | Color of descriptions and shortcuts. Default `--ui-neutral-500`, dark `--ui-neutral-400`. |
 | `--n-menu-hover`   | Background of the focused item. Default `--ui-neutral-100`, dark `--ui-neutral-800`. |
 | `--n-menu-shadow`  | Panel shadow.                                       |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-menu`
+- `.n-menu-trigger`
+- `.n-menu-panel`
+- `.n-menu-header`
+- `.n-menu-separator`
+- `.n-menu-label`
+- `.n-menu-label-text`
+- `.n-menu-label-description`
+- `.n-menu-item`
+- `.n-menu-icon`
+- `.n-menu-item-label`
+- `.n-menu-shortcut`
+- `.n-menu-enter-active`
+- `.n-menu-leave-active`
+- `.n-menu-enter-from`
+- `.n-menu-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-placement` | `bottom` `top` |
+| `data-open` | Present when set. |
+| `data-color` | `primary` `success` `info` `warning` `error` `neutral` |

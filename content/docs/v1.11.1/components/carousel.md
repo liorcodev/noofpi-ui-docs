@@ -158,3 +158,28 @@ The colors are CSS variables of the carousel. Override them after the `noofpi-ui
 | `--n-carousel-dot-hover`     | Color of a dot on hover. Default `--ui-neutral-400`, dark `--ui-neutral-500`.                       |
 | `--n-carousel-control`       | Icon color of the pause button. Default `--ui-neutral-600`, dark `--ui-neutral-400`.                |
 | `--n-carousel-control-hover` | Background of the pause button on hover. Default `--ui-neutral-100`, dark `--ui-neutral-800`.       |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-carousel`
+- `.n-carousel-frame`
+- `.n-carousel-viewport`
+- `.n-carousel-slide`
+- `.n-carousel-image`
+- `.n-carousel-caption`
+- `.n-carousel-title`
+- `.n-carousel-description`
+- `.n-carousel-arrow`
+- `.n-carousel-footer`
+- `.n-carousel-toggle`
+- `.n-carousel-indicators`
+- `.n-carousel-indicator`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-direction` | `prev` `next` |

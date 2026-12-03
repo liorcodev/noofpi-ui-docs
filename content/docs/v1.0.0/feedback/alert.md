@@ -86,3 +86,22 @@ Padding is a CSS variable. Override it after the `noofpi-ui` import.
 | ---------------- | -------------------------------------------- |
 | `--n-alert-px`   | Horizontal padding. Defaults to `1rem`.      |
 | `--n-alert-py`   | Vertical padding. Defaults to `0.875rem`.    |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-alert`
+- `.n-alert-icon`
+- `.n-alert-body`
+- `.n-alert-title`
+- `.n-alert-description`
+- `.n-alert-actions`
+- `.n-alert-close`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `solid` `outline` `soft` `subtle` |
+| `data-color` | `neutral` `primary` `success` `info` `warning` `error` |

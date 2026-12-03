@@ -147,3 +147,34 @@ Size tokens are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-input-h-sm` `--n-input-h-lg`   | Height for `size="sm"` and `size="lg"`. Default `2rem` and `3rem`.         |
 | `--n-input-px-sm` `--n-input-px-lg` | Horizontal padding for `sm` and `lg`. Default `0.625rem` and `1rem`.       |
 | `--n-input-fs-sm` `--n-input-fs-lg` | Font size for `sm` and `lg`. Default `0.8125rem` and `1rem`.               |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-input`
+- `.n-input-wrap`
+- `.n-input-addon`
+- `.n-input-prepend`
+- `.n-input-field`
+- `.n-input-leading`
+- `.n-input-trailing`
+- `.n-input-append`
+- `.n-field`
+- `.n-field-head`
+- `.n-field-label`
+- `.n-field-required`
+- `.n-field-hint`
+- `.n-field-description`
+- `.n-field-error`
+- `.n-field-help`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-addon` | Present when set. |
+| `data-leading` | Present when set. |
+| `data-trailing` | Present when set. |
+| `data-invalid` | Present when set. |

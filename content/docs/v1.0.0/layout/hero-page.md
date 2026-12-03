@@ -75,3 +75,23 @@ Override the tokens on a hero, or on a wrapper, after the `noofpi-ui` import.
 | `--n-hero-page-gap`     | The gap between the text and the media. The default is `2.5rem`.                                    |
 | `--n-hero-page-desc`    | The color of the description. The default is `--ui-neutral-500`, or `--ui-neutral-400` in dark mode. |
 | `--n-hero-page-eyebrow` | The color of the eyebrow. The default is `--ui-primary-600`, or `--ui-primary-400` in dark mode.    |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-hero-page`
+- `.n-hero-page-body`
+- `.n-hero-page-eyebrow`
+- `.n-hero-page-title`
+- `.n-hero-page-description`
+- `.n-hero-page-actions`
+- `.n-hero-page-media`
+- `.n-hero-page-image`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-layout` | `horizontal` |
+| `data-reverse` | Present when set. |

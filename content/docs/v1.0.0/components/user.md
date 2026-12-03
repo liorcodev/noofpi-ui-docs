@@ -64,3 +64,18 @@ Long names and descriptions are truncated with an ellipsis when the container is
 | `avatar`      | Replaces the avatar.                        |
 | `name`        | Replaces the name.                          |
 | `description` | Replaces the description.                   |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-user`
+- `.n-user-text`
+- `.n-user-name`
+- `.n-user-description`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `xxs` `xs` `md` `lg` `xl` `xxl` |

@@ -110,6 +110,23 @@ The component sets its CSS variables from the props, as inline styles, so use th
 | `--n-shapes-blur`   | The blur of the shapes. Set from `blur` in px, default `0px`.       |
 | `--n-shape-color`   | The color of one shape. Set from `colors` and `shade`.              |
 
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-shapes`
+- `.n-shapes-layer`
+- `.n-shape`
+- `.n-shapes-content`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-animation` | `float` `spin` `pulse` |
+| `data-empty` | Present when set. |
+
+
 ## Accessibility
 
 The background is decorative. The layer that holds the shapes has `aria-hidden="true"`, and each shape is an SVG with `focusable="false"`, so screen readers and the keyboard skip them. The content in the default slot is not hidden. Don't put information in the background only, and check the contrast of your text against the colors behind it. The animations are disabled with `prefers-reduced-motion`.

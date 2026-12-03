@@ -75,3 +75,22 @@ The trigger gets `aria-haspopup="dialog"`, `aria-expanded` and `aria-controls`, 
 | `--n-popover-border`| Panel border color. Default `--ui-neutral-200`, dark `--ui-neutral-700`. |
 | `--n-popover-fg`    | Text color. Default `--ui-neutral-800`, dark `--ui-neutral-100`. |
 | `--n-popover-shadow`| Panel shadow.                                            |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-popover`
+- `.n-popover-trigger`
+- `.n-popover-arrow`
+- `.n-popover-enter-active`
+- `.n-popover-leave-active`
+- `.n-popover-enter-from`
+- `.n-popover-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-disabled` | Present when set. |
+| `data-side` | `top` `bottom` `left` `right` |

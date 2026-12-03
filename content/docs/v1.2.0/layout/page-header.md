@@ -85,3 +85,21 @@ Override the tokens on a header, or on a wrapper, after the `noofpi-ui` import.
 | `--n-page-header-desc`       | The color of the description. The default is `--ui-neutral-500`, or `--ui-neutral-400` in dark mode. |
 
 These defaults are for `md`. The `sm` and `lg` sizes set their own values.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-page-header`
+- `.n-page-header-icon`
+- `.n-page-header-text`
+- `.n-page-header-title`
+- `.n-page-header-description`
+- `.n-page-header-actions`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |

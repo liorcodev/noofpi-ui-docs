@@ -166,3 +166,42 @@ The bar is styled with CSS variables. Override them after the `noofpi-ui` import
 | `--n-filter-bar-chip-hover`  | Background of a chip on hover.                                   |
 | `--n-filter-bar-muted`       | Color of secondary text.                                         |
 | `--n-filter-bar-link`        | Color of the Clear all and Reset links.                          |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-filter-bar`
+- `.n-filter-bar-row`
+- `.n-filter-bar-search`
+- `.n-filter-bar-search-end`
+- `.n-filter-bar-search-clear`
+- `.n-filter-bar-filters`
+- `.n-filter-bar-count`
+- `.n-filter-bar-panel`
+- `.n-filter-bar-section`
+- `.n-filter-bar-section-head`
+- `.n-filter-bar-section-label`
+- `.n-filter-bar-link`
+- `.n-filter-bar-footer`
+- `.n-filter-bar-sort`
+- `.n-filter-bar-views`
+- `.n-filter-bar-chips`
+- `.n-filter-bar-chip-list`
+- `.n-filter-bar-chip`
+- `.n-filter-bar-chip-edit`
+- `.n-filter-bar-chip-name`
+- `.n-filter-bar-chip-value`
+- `.n-filter-bar-chip-remove`
+- `.n-filter-bar-clear`
+- `.n-filter-bar-editor`
+- `.n-filter-bar-options`
+- `.n-filter-bar-option-label`
+- `.n-filter-bar-dot`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-empty` | Present when set. |

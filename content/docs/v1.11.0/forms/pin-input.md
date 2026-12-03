@@ -99,3 +99,11 @@ The cells use the size tokens of `NInput` (`--n-input-h`, `--n-input-px`, `--n-i
   --n-pin-cell-w: 3rem;
 }
 ```
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-pin`
+- `.n-input`
+- `.n-pin-cell`

@@ -59,3 +59,36 @@ const items = [
 ## Theming
 
 The sizes follow `size` (`sm`, `md` or `lg`) through `--n-command-input-fs`, `--n-command-item-py`, `--n-command-item-px`, `--n-command-label-fs` and `--n-command-desc-fs`, each with `-sm` and `-lg` variants.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-command-palette`
+- `.n-command-palette-panel`
+- `.n-command-palette-search`
+- `.n-command-palette-search-icon`
+- `.n-command-palette-input`
+- `.n-command-palette-close`
+- `.n-command-palette-shortcut`
+- `.n-command-palette-list`
+- `.n-command-palette-group`
+- `.n-command-palette-item`
+- `.n-command-palette-item-icon`
+- `.n-command-palette-item-copy`
+- `.n-command-palette-item-label`
+- `.n-command-palette-item-description`
+- `.n-command-palette-item-shortcut`
+- `.n-command-palette-empty`
+- `.n-command-palette-footer`
+- `.n-command-palette-enter-active`
+- `.n-command-palette-leave-active`
+- `.n-command-palette-enter-from`
+- `.n-command-palette-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-active` | Present when set. |

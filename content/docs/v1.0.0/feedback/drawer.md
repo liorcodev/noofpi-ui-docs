@@ -21,3 +21,7 @@ A side sheet: an [NDialog](/docs/feedback/dialog) that slides in from an edge, f
 | Prop        | Type                           | Default | Description                      |
 | ----------- | ------------------------------ | ------- | -------------------------------- |
 | `placement` | `start` `end` `top` `bottom`   | `end`   | The edge the drawer slides from. |
+
+## CSS classes
+
+`NDrawer` renders an `NDialog`, so it has no classes of its own. Style it with the [NDialog classes](/docs/feedback/dialog#css-classes).

@@ -172,3 +172,29 @@ The `sm` and `lg` sizes set their own spacing on the group, so to change those, 
 | `--n-field-array-edge`    | The border color of an `outline` card. Defaults to `--ui-neutral-200`, `--ui-neutral-800` in dark mode, and the error color when invalid. |
 | `--n-field-array-card-bg` | The background of an `outline` card. Defaults to `transparent`.                                                  |
 | `--n-field-array-line`    | The height of a row's first line, which the buttons are centered on with `align="start"`. Defaults to `--n-input-h`, or `2.5rem`, and is `0.5rem` less for `sm` and more for `lg`. Set it when the fields are taller. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-field-array`
+- `.n-field-array-content`
+- `.n-field-array-header`
+- `.n-field-array-list`
+- `.n-field-array-row`
+- `.n-field-array-actions`
+- `.n-field-array-empty`
+- `.n-field-array-error`
+- `.n-field-array-footer`
+- `.n-field-array-add`
+- `.n-field-array-hint`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `outline` |
+| `data-size` | `sm` `lg` |
+| `data-align` | `center` `start` |
+| `data-disabled` | Present when set. |
+| `data-invalid` | Present when set. |

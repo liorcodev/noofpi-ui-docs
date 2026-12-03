@@ -89,3 +89,17 @@ Override the tokens after the `noofpi-ui` import. They apply to the checkboxes a
 | `--n-check-fs`                          | Font size of the label. Default `0.875rem`.                       |
 | `--n-check-size-sm` `--n-check-size-lg` | Box size for `sm` and `lg`. Default `0.875rem` and `1.25rem`.     |
 | `--n-check-fs-sm` `--n-check-fs-lg`     | Label size for `sm` and `lg`. Default `0.8125rem` and `1rem`.     |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-checkbox`
+- `.n-checkbox-input`
+- `.n-checkbox-label`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |

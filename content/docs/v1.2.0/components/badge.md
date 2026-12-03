@@ -96,3 +96,21 @@ Size tokens are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-badge-icon-{size}` | Icon size. `md` is `0.875rem`.          |
 
 `{size}` is one of `xs` `sm` `md` `lg` `xl`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-badge`
+- `.n-badge-label`
+- `.n-badge-icon`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `solid` `outline` `soft` `subtle` |
+| `data-color` | `neutral` `primary` `success` `secondary` `info` `warning` `error` |
+| `data-size` | `xs` `sm` `md` `lg` `xl` |
+| `data-pill` | Present when set. |
+| `data-lowercase` | Present when set. |

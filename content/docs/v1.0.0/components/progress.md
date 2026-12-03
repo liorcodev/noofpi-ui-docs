@@ -89,3 +89,22 @@ Heights and the track color are CSS variables. Override them after the `noofpi-u
 | ----------------------- | ---------------------------------------------------------------------------------------------------- |
 | `--n-progress-h-{size}` | Height of the bar. `xs` is `0.25rem`, `sm` is `0.375rem`, `md` is `0.5rem` and `lg` is `0.75rem`.    |
 | `--n-progress-track`    | Color of the track. Defaults to `var(--ui-neutral-200)`, and `var(--ui-neutral-800)` in dark mode.   |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-progress`
+- `.n-progress-head`
+- `.n-progress-label`
+- `.n-progress-value`
+- `.n-progress-track`
+- `.n-progress-bar`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `info` `warning` `error` |
+| `data-size` | `md` `xs` `sm` `lg` |
+| `data-indeterminate` | Present when set. |

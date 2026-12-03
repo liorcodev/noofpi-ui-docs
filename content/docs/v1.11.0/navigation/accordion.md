@@ -119,3 +119,26 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-accordion-py-sm` `--n-accordion-py-lg` | Header padding for `sm` and `lg`. Default `0.625rem` and `1.125rem`. |
 | `--n-accordion-fs-sm` `--n-accordion-fs-lg` | Header font size for `sm` and `lg`. Default `0.875rem` and `1.0625rem`. |
 | `--n-accordion-content-fs-sm` `--n-accordion-content-fs-lg` | Panel font size for `sm` and `lg`. Default `0.8125rem` and `1rem`. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-accordion`
+- `.n-accordion-trigger`
+- `.n-accordion-item`
+- `.n-accordion-header`
+- `.n-accordion-icon`
+- `.n-accordion-label`
+- `.n-accordion-chevron`
+- `.n-accordion-panel`
+- `.n-accordion-panel-inner`
+- `.n-accordion-content`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-variant` | `outline` |
+| `data-open` | Present when set. |

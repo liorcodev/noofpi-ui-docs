@@ -79,3 +79,31 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-upload-min-h-sm` `--n-upload-min-h-lg` | Height for `sm` and `lg`. Default `7rem` and `12rem`.            |
 | `--n-upload-p-sm` `--n-upload-p-lg`       | Padding for `sm` and `lg`. Default `1rem` and `2rem`.              |
 | `--n-upload-fs-sm` `--n-upload-fs-lg`     | Font size for `sm` and `lg`. Default `0.8125rem` and `1rem`.       |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-file-upload`
+- `.n-file-upload-input`
+- `.n-file-upload-dropzone`
+- `.n-file-upload-icon-wrap`
+- `.n-file-upload-icon`
+- `.n-file-upload-copy`
+- `.n-file-upload-description`
+- `.n-file-upload-error`
+- `.n-file-upload-list`
+- `.n-file-upload-file`
+- `.n-file-upload-file-icon`
+- `.n-file-upload-file-copy`
+- `.n-file-upload-file-name`
+- `.n-file-upload-file-size`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `sm` `lg` |
+| `data-disabled` | Present when set. |
+| `data-dragging` | Present when set. |
+| `data-invalid` | Present when set. |

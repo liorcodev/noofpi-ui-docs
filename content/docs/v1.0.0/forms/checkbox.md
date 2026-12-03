@@ -55,3 +55,11 @@ Native attributes (`name`, `value`, `disabled`, ...) go to the `<input>`, while 
 | Slot      | Description                          |
 | --------- | ------------------------------------ |
 | `default` | The label content, instead of `label`. |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-checkbox`
+- `.n-checkbox-input`
+- `.n-checkbox-label`

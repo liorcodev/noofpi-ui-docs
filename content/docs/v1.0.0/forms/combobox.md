@@ -58,3 +58,32 @@ Typing opens the list. `ArrowDown` and `ArrowUp` open it and move between enable
 ## Theming
 
 The list uses the `--n-select-*` variables of [NSelect](/docs/forms/select#theming) and the field the `--n-input-*` tokens of [NInput](/docs/forms/input).
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-combobox`
+- `.n-select`
+- `.n-combobox-control`
+- `.n-combobox-input`
+- `.n-combobox-clear`
+- `.n-select-chevron`
+- `.n-select-list`
+- `.n-select-option`
+- `.n-select-icon`
+- `.n-select-option-text`
+- `.n-select-label`
+- `.n-select-description`
+- `.n-select-check`
+- `.n-combobox-empty`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-disabled` | Present when set. |
+| `data-invalid` | Present when set. |
+| `data-active` | Present when set. |

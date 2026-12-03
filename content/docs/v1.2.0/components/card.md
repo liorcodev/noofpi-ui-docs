@@ -110,3 +110,28 @@ tile.
 | Variable     | Description                                                              |
 | ------------ | ------------------------------------------------------------------------ |
 | `--n-card-p` | The padding of the header, content and footer. The default is `1.25rem`. |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-card`
+- `.n-stat`
+- `.n-card-media`
+- `.n-card-header`
+- `.n-card-body`
+- `.n-card-footer`
+- `.n-stat-head`
+- `.n-stat-label`
+- `.n-stat-icon`
+- `.n-stat-value`
+- `.n-stat-description`
+- `.n-stat-trend`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-variant` | `outline` `solid` `soft` `subtle` |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-trend` | `up` `down` |

@@ -129,3 +129,33 @@ Size tokens are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-input-h`   | Height of the input. Default `2.5rem`.   |
 | `--n-input-px`  | Horizontal padding. Default `0.75rem`.   |
 | `--n-input-fs`  | Font size. Default `0.875rem`.           |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-input`
+- `.n-input-wrap`
+- `.n-input-addon`
+- `.n-input-prepend`
+- `.n-input-field`
+- `.n-input-leading`
+- `.n-input-trailing`
+- `.n-input-append`
+- `.n-field`
+- `.n-field-head`
+- `.n-field-label`
+- `.n-field-required`
+- `.n-field-hint`
+- `.n-field-description`
+- `.n-field-error`
+- `.n-field-help`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-addon` | Present when set. |
+| `data-leading` | Present when set. |
+| `data-trailing` | Present when set. |
+| `data-invalid` | Present when set. |

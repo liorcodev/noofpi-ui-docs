@@ -86,3 +86,21 @@ Sizes are CSS variables. Override them after the `noofpi-ui` import.
 | `--n-avatar-border-w`    | Border width of a bordered avatar. Defaults to `2px`.                       |
 
 `{size}` is one of `xxs` `xs` `sm` `md` `lg` `xl` `xxl`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-avatar`
+- `.n-avatar-image`
+- `.n-avatar-text`
+- `.n-avatar-icon`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-size` | `xxs` `xs` `sm` `md` `lg` `xl` `xxl` |
+| `data-shape` | `circle` `rounded` `square` |
+| `data-color` | `primary` `neutral` `success` `secondary` `info` `warning` `error` |
+| `data-bordered` | Present when set. |

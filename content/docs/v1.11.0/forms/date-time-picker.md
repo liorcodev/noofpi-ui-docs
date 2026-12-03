@@ -170,3 +170,36 @@ keep their own tokens below.
 | `--n-date-time-picker-option-h` | Height of a time option. Default `2rem`.                               |
 | `--n-date-time-picker-hover`    | Background of a hovered time option. Default neutral 100, 800 in dark. |
 | `--n-date-time-picker-muted`    | Color of the clock icon. Default neutral 400, 600 in dark.             |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-date-time-picker`
+- `.n-date-time-picker-column`
+- `.n-date-time-picker-trigger`
+- `.n-date-time-picker-icon`
+- `.n-date-time-picker-value`
+- `.n-date-time-picker-popover`
+- `.n-date-time-picker-body`
+- `.n-date-time-picker-time`
+- `.n-date-time-picker-time-head`
+- `.n-date-time-picker-time-icon`
+- `.n-date-time-picker-time-text`
+- `.n-date-time-picker-columns`
+- `.n-date-time-picker-option`
+- `.n-date-time-picker-footer`
+- `.n-date-time-picker-done`
+- `.n-date-time-picker-enter-active`
+- `.n-date-time-picker-leave-active`
+- `.n-date-time-picker-enter-from`
+- `.n-date-time-picker-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-selected` | Present when set. |
+| `data-open` | Present when set. |
+| `data-side` | `bottom` `top` |
+| `data-placeholder` | Present when set. |

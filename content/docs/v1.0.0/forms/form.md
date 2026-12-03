@@ -89,3 +89,15 @@ const form = useDoofpiForm(createUser, {
 | `validate()` | Validates without submitting and returns whether it is valid. |
 | `reset()`    | Clears the errors, or resets the `form`.                     |
 | `errors`     | The current field errors.                                    |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-form`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-invalid` | Present when set. |

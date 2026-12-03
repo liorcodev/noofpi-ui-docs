@@ -122,3 +122,31 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-accessibility-active-fg`   | Text color of an adjustment that is on. Default `#fff`, dark `--ui-primary-950`. |
 | `--n-accessibility-shadow`      | Menu shadow.                                                     |
 | `--n-accessibility-guide`       | Color of the reading guide. Default `#ffd400`.                   |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-accessibility`
+- `.n-accessibility-trigger`
+- `.n-accessibility-skip`
+- `.n-accessibility-dock`
+- `.n-accessibility-panel`
+- `.n-accessibility-header`
+- `.n-accessibility-title`
+- `.n-accessibility-body`
+- `.n-accessibility-section`
+- `.n-accessibility-heading`
+- `.n-accessibility-stepper`
+- `.n-accessibility-value`
+- `.n-accessibility-options`
+- `.n-accessibility-option`
+- `.n-accessibility-option-label`
+- `.n-accessibility-check`
+- `.n-accessibility-footer`
+- `.n-accessibility-link`
+- `.n-accessibility-guide`
+- `.n-accessibility-enter-active`
+- `.n-accessibility-leave-active`
+- `.n-accessibility-enter-from`
+- `.n-accessibility-leave-to`

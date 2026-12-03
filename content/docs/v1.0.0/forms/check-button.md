@@ -60,3 +60,7 @@ The slots of `NButton` are forwarded.
 | `default`  | The content of the button, instead of `label`. |
 | `leading`  | Replaces the leading icon.                     |
 | `trailing` | Replaces the trailing icon.                    |
+
+## CSS classes
+
+`NCheckButton` renders an `NButton`, so it has no classes of its own. Style it with the [NButton classes](/docs/components/button#css-classes).

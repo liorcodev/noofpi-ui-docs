@@ -96,3 +96,24 @@ Override the tokens after the `noofpi-ui` import.
 | `--n-data-list-value`        | The color of the values and the title. The default is `--ui-neutral-900`, or `--ui-neutral-100` in dark mode. |
 
 `{size}` is one of `sm` `md` `lg`.
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-data-list`
+- `.n-data-list-row`
+- `.n-data-list-head`
+- `.n-data-list-icon`
+- `.n-data-list-title`
+- `.n-data-list-body`
+- `.n-data-list-label`
+- `.n-data-list-value`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-color` | `primary` `neutral` `success` `info` `warning` `error` |
+| `data-size` | `md` `sm` `lg` |
+| `data-divided` | Present when set. |

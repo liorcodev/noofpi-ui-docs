@@ -137,3 +137,22 @@ The spacing of the status is a CSS variable. Override them after the `noofpi-ui`
 | ------------------------------- | --------------------------------------------------------------------- |
 | `--n-infinite-scroll-status-py` | Vertical padding of the status. Defaults to `1rem`.                   |
 | `--n-infinite-scroll-gap`       | Gap between the icon, the text and the button. Defaults to `0.5rem`.  |
+
+## CSS classes
+
+Besides the variables, every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-infinite-scroll`
+- `.n-infinite-scroll-footer`
+- `.n-infinite-scroll-sentinel`
+- `.n-infinite-scroll-status`
+- `.n-infinite-scroll-spinner`
+- `.n-infinite-scroll-icon`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-direction` | `up` `down` |
+| `data-state` | `error` |
+| `data-scroller` | Present when set. |

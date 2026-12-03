@@ -54,3 +54,35 @@ const items = [
 | ------- | ------------------- | ------------------------------ |
 | `item`  | `item`, `active`    | Replaces a command row.        |
 | `empty` | -                   | Replaces the empty-state view. |
+
+## CSS classes
+
+Every part can be styled by its class with plain CSS after the `noofpi-ui` import. The component styles live in `@layer components`, so your unlayered CSS overrides them without `!important`.
+
+- `.n-command-palette`
+- `.n-command-palette-panel`
+- `.n-command-palette-search`
+- `.n-command-palette-search-icon`
+- `.n-command-palette-input`
+- `.n-command-palette-close`
+- `.n-command-palette-shortcut`
+- `.n-command-palette-list`
+- `.n-command-palette-group`
+- `.n-command-palette-item`
+- `.n-command-palette-item-icon`
+- `.n-command-palette-item-copy`
+- `.n-command-palette-item-label`
+- `.n-command-palette-item-description`
+- `.n-command-palette-item-shortcut`
+- `.n-command-palette-empty`
+- `.n-command-palette-footer`
+- `.n-command-palette-enter-active`
+- `.n-command-palette-leave-active`
+- `.n-command-palette-enter-from`
+- `.n-command-palette-leave-to`
+
+The state is exposed as attributes, so you can style it without extra classes.
+
+| Attribute | Values |
+| --- | --- |
+| `data-active` | Present when set. |
