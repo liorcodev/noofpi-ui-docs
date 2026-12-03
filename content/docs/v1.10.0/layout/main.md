@@ -1,0 +1,52 @@
+---
+title: NMain
+description: The semantic main landmark of a page, aligned with NHeader and NFooter.
+---
+
+# NMain
+
+Renders the `<main>` element that holds the primary content of a page. By default it is limited to a maximum width and centered, so it lines up with [NHeader](/docs/layout/header) and [NFooter](/docs/layout/footer).
+
+::component-example{name="main/basic"}
+::
+
+## Full width
+
+`container` set to `false` removes the width limit and the horizontal padding, so the content spans its parent.
+
+::component-example{name="main/full-width"}
+::
+
+## Accessibility
+
+`main` is a landmark that screen reader users can jump to. Use one per page, outside any `header`, `footer`, `nav` or `aside`. `NDashboard` already renders its own `main`, so don't wrap its content in an `NMain`.
+
+Attributes fall through to the element, so `id="main"` makes a skip link target.
+
+## API
+
+### Props
+
+| Prop        | Type      | Default | Description                                                                      |
+| ----------- | --------- | ------- | -------------------------------------------------------------------------------- |
+| `container` | `boolean` | `true`  | Keeps the content within `--n-main-max-w`, centered, with `--n-main-px` padding. |
+
+### Slots
+
+| Slot      | Description              |
+| --------- | ------------------------ |
+| `default` | The content of the page. |
+
+## Theming
+
+```css
+:root {
+  --n-main-py: 3rem;
+}
+```
+
+| Variable         | Description                                              |
+| ---------------- | -------------------------------------------------------- |
+| `--n-main-max-w` | Maximum content width with `container`. Default `80rem`. |
+| `--n-main-px`    | Horizontal padding with `container`. Default `1.5rem`.   |
+| `--n-main-py`    | Vertical padding. Default `0`.                           |
