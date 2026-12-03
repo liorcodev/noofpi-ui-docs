@@ -175,7 +175,8 @@ The variables above cover sizes, the background and the border. For anything els
 | `.n-header-sidebar-toggle`               | The sidebar button, shown inside an `NDashboard`.                                                                   |
 | `.n-header-panel`                        | The mobile menu panel below the bar.                                                                                |
 | `.n-header-panel-nav`                    | The `nav` with the links inside the mobile menu panel.                                                              |
-| `.n-header-panel-enter-active` `.n-header-panel-leave-active` `.n-header-panel-enter-from` `.n-header-panel-leave-to` | The classes of the panel open and close transition. |
+
+The open and close transition of the panel uses `.n-header-panel-enter-active`, `.n-header-panel-leave-active`, `.n-header-panel-enter-from` and `.n-header-panel-leave-to`.
 
 The state is exposed as attributes, so you can style it without extra classes.
 
@@ -185,6 +186,10 @@ The state is exposed as attributes, so you can style it without extra classes.
 | `data-shadow`                               | `.n-header`     | `none`, `sm`, `md`, `lg` or `xl`. `scroll` resolves to `md` or `none`. |
 | `data-nav-align`                            | `.n-header`     | `left`, `center` or `right`.                                    |
 | `data-breakpoint`                           | `.n-header`     | `sm`, `md`, `lg` or `xl`.                                       |
-| `data-sticky` `data-border` `data-container` `data-open` `data-sidebar` | `.n-header` | Present when `sticky`, `border`, `container`, the mobile menu is open, or the header is inside an `NDashboard` with a sidebar. |
+| `data-sticky`                               | `.n-header`     | Present when `sticky` is set.                                   |
+| `data-border`                               | `.n-header`     | Present when `border` is set.                                   |
+| `data-container`                            | `.n-header`     | Present when `container` is set.                                |
+| `data-open`                                 | `.n-header`     | Present while the mobile menu is open.                          |
+| `data-sidebar`                              | `.n-header`     | Present inside an `NDashboard` with a sidebar.                  |
 | `data-active`, `aria-current="page"`        | `.n-header-link` | The current page. A router component such as `NoofpiLink` sets only `aria-current`. |
 | `aria-disabled="true"`                      | `.n-header-link` | A `disabled` item.                                              |
