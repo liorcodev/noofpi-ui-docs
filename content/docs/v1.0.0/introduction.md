@@ -23,8 +23,9 @@ noofpi-ui is a set of [Tailwind](https://tailwindcss.com) v4 components for [noo
 ## Components
 
 - [Components](/docs/components/button): `NButton`, `NCopyButton`, `NBadge`, `NChip`, `NAvatar`, `NUser`, `NProgress`, `NCard`, `NStat`, `NDataList`, `NMarquee`, `NCarousel`, `NTimeline`, `NSeparator`, `NQRCode`, `NChat`, `NEmptyState`.
-- [Layout](/docs/layout/header): `NPageHeader`, `NHeroPage`, `NHeader`, `NFooter`, `NDashboard`, `NSidebar`, `NInbox`.
-- [Backgrounds](/docs/backgrounds/blobs): `NBlobs`, `NShapes`.
+- [Layout](/docs/layout/header): `NPageHeader`, `NHeroPage`, `NSection`, `NHeader`, `NFooter`, `NDashboard`, `NSidebar`, `NInbox`.
+- [Backgrounds](/docs/backgrounds/blobs): `NBlobs`, `NShapes`, `NGlow`.
+- [Scroll Effects](/docs/scroll/reveal): `NScrollReveal`, `NScrollStack`, `NScrollBackground`, `NParallax`, `NScrollSteps`.
 - [Data](/docs/data/table): `NTable`, `NFileExplorer`, `NKanban`, `NFilterBar`, `NInfiniteScroll`.
 - [Forms](/docs/forms/form): `NForm`, `NFormField`, `NInput`, `NTextarea`, `NTagsInput`, `NNumberInput`, `NPinInput`, `NCheckbox`, `NCheckButton`, `NToggleGroup`, `NSwitch`, `NSlider`, `NRating`, `NFieldArray`, `NCheckboxGroup`, `NRadioGroup`, `NSelect`, `NCombobox`, `NCalendar`, `NDatePicker`, `NDateTimePicker`, `NColorPicker`, `NAuthForm`, `NFileUpload`.
 - [Navigation](/docs/navigation/menu): `NMenu`, `NContextMenu`, `NTree`, `NTabs`, `NBreadcrumb`, `NStepper`, `NPagination`, `NAccordion`, `NCollapsible`, `NCommandPalette`.

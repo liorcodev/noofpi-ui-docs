@@ -122,6 +122,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
     items: [
       { title: 'Page Header', slug: 'layout/page-header' },
       { title: 'Hero Page', slug: 'layout/hero-page' },
+      {
+        title: 'Section',
+        slug: 'layout/section',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      },
       { title: 'Header', slug: 'layout/header' },
       { title: 'Footer', slug: 'layout/footer' },
       { title: 'Dashboard & Sidebar', slug: 'layout/dashboard' },
@@ -147,6 +153,47 @@ export const DOCS_NAV: DocsNavGroup[] = [
         slug: 'backgrounds/shapes',
         versions: ['v1.8.0', 'v1.9.0'],
         added: '2026-11-23'
+      },
+      {
+        title: 'Glow',
+        slug: 'backgrounds/glow',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      }
+    ]
+  },
+  {
+    group: 'Scroll Effects',
+    items: [
+      {
+        title: 'Scroll Reveal',
+        slug: 'scroll/reveal',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      },
+      {
+        title: 'Scroll Stack',
+        slug: 'scroll/stack',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      },
+      {
+        title: 'Scroll Background',
+        slug: 'scroll/background',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      },
+      {
+        title: 'Parallax',
+        slug: 'scroll/parallax',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
+      },
+      {
+        title: 'Scroll Steps',
+        slug: 'scroll/steps',
+        versions: ['v1.13.0'],
+        added: '2026-12-08'
       }
     ]
   },
