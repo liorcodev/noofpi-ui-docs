@@ -1,5 +1,5 @@
 <template>
-  <NScrollSteps v-model="active" :steps="steps" :top="16" />
+  <NScrollSteps v-model="active" :steps="steps" :top="88" />
   <p class="mt-4 text-sm">Active step: {{ active }}</p>
 </template>
 

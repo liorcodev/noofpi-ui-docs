@@ -91,6 +91,16 @@ function copy() {
 .example-preview.not-prose.not-prose.not-prose :is(*, *::before, *::after) {
   all: revert-layer;
 }
+/* Scroll effects follow the scroll of the page, so nothing around them may scroll or clip: that would break `position: sticky` */
+.example:has(.n-scroll-stack, .n-scroll-bg, .n-scroll-steps, .n-parallax) {
+  overflow: visible;
+}
+.example:has(.n-scroll-stack, .n-scroll-bg, .n-scroll-steps, .n-parallax) > :first-child {
+  border-radius: 1rem 1rem 0 0;
+}
+.example:has(.n-scroll-stack, .n-scroll-bg, .n-scroll-steps, .n-parallax) .example-preview {
+  overflow: visible;
+}
 .example .example-code pre {
   margin: 0;
   border: none;

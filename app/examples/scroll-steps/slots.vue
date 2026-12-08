@@ -1,5 +1,5 @@
 <template>
-  <NScrollSteps :steps="steps" side="start" :top="16">
+  <NScrollSteps :steps="steps" side="start" :top="88">
     <template #step="{ step, index, active }">
       <NBadge :label="`Step ${index + 1}`" :color="active ? 'primary' : 'neutral'" />
       <h3 class="text-2xl font-semibold">{{ step.title }}</h3>

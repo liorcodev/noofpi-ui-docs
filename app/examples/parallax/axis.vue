@@ -1,10 +1,17 @@
 <template>
-  <div class="overflow-hidden py-24">
-    <NParallax axis="x" :speed="0.4">
+  <div class="space-y-6 overflow-hidden py-24">
+    <NParallax axis="x" :speed="0.5">
       <div
-        class="grid h-28 place-items-center rounded-2xl bg-amber-500 text-xl font-semibold text-white"
+        class="grid h-20 place-items-center rounded-2xl bg-amber-500 text-lg font-semibold text-white"
       >
-        axis="x"
+        speed 0.5: slides to the right as you scroll down
+      </div>
+    </NParallax>
+    <NParallax axis="x" :speed="-0.5">
+      <div
+        class="grid h-20 place-items-center rounded-2xl bg-(--ui-primary-500) text-lg font-semibold text-white"
+      >
+        speed -0.5: slides to the left as you scroll down
       </div>
     </NParallax>
   </div>

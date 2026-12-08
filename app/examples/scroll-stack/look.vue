@@ -1,5 +1,5 @@
 <template>
-  <NScrollStack :top="16" :offset="28" :gap="48" :scale="0.08" :dim="0.15" :blur="1.5">
+  <NScrollStack :top="88" :offset="28" :gap="48" :scale="0.08" :dim="0.15" :blur="1.5">
     <div
       v-for="n in 4"
       :key="n"

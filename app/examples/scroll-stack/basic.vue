@@ -1,5 +1,5 @@
 <template>
-  <NScrollStack :top="16">
+  <NScrollStack :top="88">
     <div
       v-for="card in cards"
       :key="card.title"

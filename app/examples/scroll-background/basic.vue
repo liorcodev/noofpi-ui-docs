@@ -1,6 +1,6 @@
 <template>
   <NScrollBackground :src="image" :overlay="0.3" class="text-white">
-    <div class="space-y-6 px-6 py-32">
+    <div class="space-y-[60svh] px-6 py-[40svh]">
       <h3 class="text-3xl font-bold">A background that stays</h3>
       <p>The image appears as this section comes in and goes as it leaves.</p>
       <p>The text scrolls over it.</p>
