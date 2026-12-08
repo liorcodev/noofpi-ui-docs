@@ -34,6 +34,24 @@ description: Light effects around an element: glow, gradient, ring, sparkles and
 ::component-example{name="glow/size" height="220px"}
 ::
 
+### Small content
+
+The effects are sized from the content, so on a small element, such as a 10px dot, some of them are not visible:
+
+- `aurora` needs large content. Its clouds are about half the size of the content and are blurred by twice `blur`, and the effect is clipped to the content, so on a small element nothing is left to see. Use it on an avatar, a card or similar.
+- `glow` and `gradient` are hidden behind the content at `size="1"`. Use `2` or more.
+- `blur` softens what is behind the content, so there is nothing to see on a plain background.
+
+`ring`, `orbit` and `sparkles` stay visible on small content, and so do `glow` and `gradient` with a bigger `size`.
+
+When the content is another component, make sure it takes up space. An [NChip](/docs/components/chip) wraps its content and pins the dot to a corner, so an `NChip` without content inside an `NGlow` has no size. Set `standalone` to render only the dot.
+
+```vue
+<NGlow :effects="['ring']" color="success">
+  <NChip standalone color="success" size="sm" />
+</NGlow>
+```
+
 ## Gradient, aurora and blur
 
 `colors` takes theme color names (`primary`, `secondary`, `neutral`, `success`, `info`, `warning` and `error`) or any CSS color, and `gradient` and `aurora` use them in turn. Without `colors` they use `color` and `secondary`. `color` itself sets the color of the other effects.
