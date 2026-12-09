@@ -33,7 +33,7 @@ The component exposes `submit()`, `validate()`, `reset()` and `errors` through a
 
 ## With useDoofpiForm
 
-The `form` prop takes the result of noofpi's [`useDoofpiForm`](https://liorcodev.github.io/noofpi-docs/docs/doofpi/forms), so the browser and the doofpi endpoint share one schema. It validates, submits, and maps the server's 400 errors onto the fields. `schema` and `state` are ignored when `form` is set, and the slot also receives `failure` and `submitting`. This needs the noofpi framework, so the example is not live.
+The `form` prop takes the result of noofpi's [`useDoofpiForm`](https://liorcodev.github.io/noofpi-docs/docs/doofpi/forms), so the browser and the doofpi endpoint share one schema. It validates, submits, and maps the server's 400 errors onto the fields. `schema` and `state` are ignored when `form` is set, and the slot also receives `failure` and `submitting`. Put each input in an `NFormField` with its `name`, and it shows that field's error, from the schema or the server. A bare `<input>` has no styling and no error. This needs the noofpi framework, so the example is not live.
 
 ```vue
 <script setup lang="ts">
@@ -47,9 +47,10 @@ const form = useDoofpiForm(createUser, {
 
 <template>
   <NForm :form="form" @submit="created = $event">
-    <template #default="{ errors, failure, submitting }">
-      <input v-model="form.values.email" />
-      <p v-if="errors.email">{{ errors.email[0] }}</p>
+    <template #default    ="{ failure, submitting }">
+      <NFormField name="email" label="Email" required>
+            <NInput v-model="form.values.email" type="email" />
+      </NFormField>
       <p v-if="failure">{{ failure }}</p>
       <NButton type="submit" label="Create" :loading="submitting" />
     </template>
