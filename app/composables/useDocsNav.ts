@@ -62,6 +62,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         added: '2026-11-23'
       },
       { title: 'Badge', slug: 'components/badge' },
+      {
+        title: 'Label',
+        slug: 'components/label',
+        versions: ['v1.14.0'],
+        added: '2026-12-10'
+      },
       { title: 'Chip', slug: 'components/chip' },
       { title: 'Avatar', slug: 'components/avatar' },
       { title: 'User', slug: 'components/user' },
