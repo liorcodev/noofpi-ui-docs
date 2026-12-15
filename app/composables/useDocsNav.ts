@@ -138,6 +138,18 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Footer', slug: 'layout/footer' },
       { title: 'Dashboard & Sidebar', slug: 'layout/dashboard' },
       {
+        title: 'Flex',
+        slug: 'layout/flex',
+        versions: ['v1.17.0'],
+        added: '2026-12-15'
+      },
+      {
+        title: 'Grid',
+        slug: 'layout/grid',
+        versions: ['v1.17.0'],
+        added: '2026-12-15'
+      },
+      {
         title: 'Inbox',
         slug: 'layout/inbox',
         versions: ['v1.9.0'],

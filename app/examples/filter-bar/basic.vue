@@ -1,5 +1,7 @@
 <script setup lang="ts">
-const filters = [
+import { useFilterBar, type FilterBarFilter } from 'noofpi-ui';
+
+const filters: FilterBarFilter[] = [
   {
     key: 'status',
     label: 'Status',
@@ -11,7 +13,7 @@ const filters = [
     ]
   },
   { key: 'verified', label: 'Verified', type: 'boolean' }
-] as const;
+];
 
 const users = [
   { name: 'Ava Martin', status: 'active', verified: true },
@@ -20,28 +22,18 @@ const users = [
   { name: 'Leo Fischer', status: 'blocked', verified: true }
 ];
 
-const value = ref({ search: '', filters: {}, sort: null });
-
-const visible = computed(() => {
-  const { search, filters: active } = value.value as {
-    search: string;
-    filters: Record<string, unknown>;
-  };
-  return users.filter(
-    user =>
-      user.name.toLowerCase().includes(search.toLowerCase()) &&
-      Object.entries(active).every(([key, wanted]) => user[key as keyof typeof user] === wanted)
-  );
-});
+const list = useFilterBar(users, { filters, searchKeys: ['name'] });
 </script>
 
 <template>
   <div class="flex flex-col gap-4">
-    <NFilterBar v-model="value" :filters="[...filters]" search-placeholder="Search users" />
+    <NFilterBar v-bind="list.bind" search-placeholder="Search users" />
 
     <ul class="flex flex-col gap-1 text-sm">
-      <li v-for="user in visible" :key="user.name">{{ user.name }} ({{ user.status }})</li>
-      <li v-if="!visible.length" class="text-neutral-500">No users match.</li>
+      <li v-for="user in list.filtered.value" :key="user.name">
+        {{ user.name }} ({{ user.status }})
+      </li>
+      <li v-if="!list.filtered.value.length" class="text-neutral-500">No users match.</li>
     </ul>
   </div>
 </template>
