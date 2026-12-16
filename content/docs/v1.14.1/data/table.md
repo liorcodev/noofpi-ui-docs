@@ -225,6 +225,29 @@ const table = useTableState(source, options);
 
 `source` is the rows: an array, a ref or a getter. The state is created on every call, so nothing is shared between components or between requests on a server.
 
+Spread the three parts of `bind` on the components with `v-bind`. This connects the table, the filter bar and the pagination to the same state:
+
+```vue
+<script setup lang="ts">
+import { useTableState, type TableColumn } from 'noofpi-ui';
+
+const columns: TableColumn[] = [
+  { key: 'name', label: 'Name', sortable: true },
+  { key: 'email', label: 'Email' }
+];
+
+const table = useTableState(users, { columns, pageSize: 10 });
+</script>
+
+<template>
+  <NFilterBar v-bind="table.bind.filterBar" />
+  <NTable v-bind="table.bind.table" row-key="id" />
+  <NPagination v-bind="table.bind.pagination" />
+</template>
+```
+
+`bind.table` sets `columns`, `data`, `sort` and `empty` for you, so don't pass them again. See the [full example](#search-filters-and-pagination).
+
 ### Options
 
 | Option       | Type                                          | Default        | Description                                                                                  |
