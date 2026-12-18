@@ -71,6 +71,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Chip', slug: 'components/chip' },
       { title: 'Avatar', slug: 'components/avatar' },
       { title: 'User', slug: 'components/user' },
+      {
+        title: 'User Menu',
+        slug: 'components/user-menu',
+        versions: ['v1.18.0'],
+        added: '2026-12-18'
+      },
       { title: 'Progress', slug: 'components/progress' },
       { title: 'Card & Stat', slug: 'components/card' },
       { title: 'Data List', slug: 'components/data-list' },
@@ -319,6 +325,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
           'v1.8.0',
           'v1.9.0'
         ]
+      },
+      {
+        title: 'Avatar Upload',
+        slug: 'forms/avatar-upload',
+        versions: ['v1.18.0'],
+        added: '2026-12-18'
       }
     ]
   },
