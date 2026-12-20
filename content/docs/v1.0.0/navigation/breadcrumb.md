@@ -37,6 +37,25 @@ Links are plain `a` elements. Set `linkAs` to `RouterLink` or `NoofpiLink`, and 
 <NBreadcrumb :items="items" :link-as="NoofpiLink" />
 ```
 
+## With useBreadcrumb
+
+In a noofpi app, [`useBreadcrumb`](https://liorcodev.github.io/noofpi-docs/docs/v5.2.0/core-concepts/breadcrumb) builds `items` from the current route, one crumb per path segment. Its items are the same `{ label, to?, icon? }` objects, so pass them straight in. It leaves `to` off folders without a page and off the current page, and a page can name its own crumb with `setLabel`.
+
+```vue
+<script setup lang="ts">
+import { NoofpiLink } from "noofpi/runtime";
+
+const { items } = useBreadcrumb({
+  home: { label: "Home", icon: "i-lucide-house", to: "/dashboard" },
+  skip: 1,
+});
+</script>
+
+<template>
+  <NBreadcrumb :items="items" :link-as="NoofpiLink" />
+</template>
+```
+
 ## Accessibility
 
 It is a `nav` landmark labelled by `label`, with an ordered list inside. The current page has `aria-current="page"`. The separators are hidden from assistive technology, and the arrows flip in right-to-left layouts.
