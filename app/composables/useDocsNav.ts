@@ -69,6 +69,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         added: '2026-12-10'
       },
       { title: 'Chip', slug: 'components/chip' },
+      {
+        title: 'Status Icon',
+        slug: 'components/status-icon',
+        versions: ['v1.19.0'],
+        added: '2026-12-20'
+      },
       { title: 'Avatar', slug: 'components/avatar' },
       { title: 'User', slug: 'components/user' },
       {
@@ -392,6 +398,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       },
       { title: 'Skeleton', slug: 'feedback/skeleton' },
       { title: 'Dialog', slug: 'feedback/dialog' },
+      {
+        title: 'Confirm',
+        slug: 'feedback/confirm',
+        versions: ['v1.19.0'],
+        added: '2026-12-20'
+      },
       { title: 'Drawer', slug: 'feedback/drawer' },
       {
         title: 'Tooltip',
