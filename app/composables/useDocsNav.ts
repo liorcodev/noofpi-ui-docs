@@ -74,6 +74,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         versions: ['v1.14.0'],
         added: '2026-12-10'
       },
+      {
+        title: 'Title',
+        slug: 'components/title',
+        versions: ['v1.21.0'],
+        added: '2026-12-21'
+      },
       { title: 'Chip', slug: 'components/chip' },
       {
         title: 'Status Icon',
