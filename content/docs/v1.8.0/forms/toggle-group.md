@@ -1,4 +1,4 @@
-﻿---
+---
 title: NToggleGroup
 description: A row of buttons where one or several can be on.
 ---
