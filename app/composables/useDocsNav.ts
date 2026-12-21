@@ -63,6 +63,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       },
       { title: 'Badge', slug: 'components/badge' },
       {
+        title: 'Status Badge',
+        slug: 'components/status-badge',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
+      {
         title: 'Label',
         slug: 'components/label',
         versions: ['v1.14.0'],
@@ -86,6 +92,30 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Progress', slug: 'components/progress' },
       { title: 'Card & Stat', slug: 'components/card' },
       { title: 'Data List', slug: 'components/data-list' },
+      {
+        title: 'Date Time',
+        slug: 'components/date-time',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
+      {
+        title: 'Country',
+        slug: 'components/country',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
+      {
+        title: 'Kbd',
+        slug: 'components/kbd',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
+      {
+        title: 'Code Block',
+        slug: 'components/code-block',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
       { title: 'Marquee', slug: 'components/marquee' },
       {
         title: 'Carousel',
@@ -149,6 +179,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Header', slug: 'layout/header' },
       { title: 'Footer', slug: 'layout/footer' },
       { title: 'Dashboard & Sidebar', slug: 'layout/dashboard' },
+      {
+        title: 'Splitter',
+        slug: 'layout/splitter',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
       {
         title: 'Flex',
         slug: 'layout/flex',
@@ -428,6 +464,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         added: '2026-11-19'
       },
       { title: 'Scroll To Top', slug: 'feedback/scroll-to-top' },
+      {
+        title: 'Tour',
+        slug: 'feedback/tour',
+        versions: ['v1.20.0'],
+        added: '2026-12-21'
+      },
       {
         title: 'Accessibility',
         slug: 'feedback/accessibility',
