@@ -99,6 +99,18 @@ export const DOCS_NAV: DocsNavGroup[] = [
       { title: 'Card & Stat', slug: 'components/card' },
       { title: 'Data List', slug: 'components/data-list' },
       {
+        title: 'Key Value',
+        slug: 'components/key-value',
+        versions: ['v1.22.0'],
+        added: '2026-12-22'
+      },
+      {
+        title: 'Overflow List',
+        slug: 'components/overflow-list',
+        versions: ['v1.22.0'],
+        added: '2026-12-22'
+      },
+      {
         title: 'Date Time',
         slug: 'components/date-time',
         versions: ['v1.20.0'],
@@ -190,6 +202,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         slug: 'layout/splitter',
         versions: ['v1.20.0'],
         added: '2026-12-21'
+      },
+      {
+        title: 'Sticky',
+        slug: 'layout/sticky',
+        versions: ['v1.22.0'],
+        added: '2026-12-22'
       },
       {
         title: 'Flex',
@@ -304,6 +322,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
     items: [
       { title: 'Form', slug: 'forms/form' },
       { title: 'Form Field & Input', slug: 'forms/input' },
+      {
+        title: 'Secret Input',
+        slug: 'forms/secret-input',
+        versions: ['v1.22.0'],
+        added: '2026-12-22'
+      },
       {
         title: 'Textarea',
         slug: 'forms/textarea',
