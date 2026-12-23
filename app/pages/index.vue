@@ -81,13 +81,24 @@ const groups = [
       'Button',
       'Copy Button',
       'Badge',
+      'Status Badge',
+      'Label',
+      'Title',
       'Chip',
+      'Status Icon',
       'Avatar',
       'User',
+      'User Menu',
       'Progress',
       'Card',
       'Stat',
       'Data List',
+      'Key Value',
+      'Overflow List',
+      'Date Time',
+      'Country',
+      'Kbd',
+      'Code Block',
       'Marquee',
       'Carousel',
       'Timeline',
@@ -100,12 +111,30 @@ const groups = [
   {
     title: 'Layout',
     to: '/docs/layout/header',
-    items: ['Page Header', 'Hero Page', 'Header', 'Footer', 'Dashboard', 'Sidebar', 'Inbox']
+    items: [
+      'Page Header',
+      'Hero Page',
+      'Section',
+      'Header',
+      'Footer',
+      'Dashboard',
+      'Sidebar',
+      'Splitter',
+      'Sticky',
+      'Flex',
+      'Grid',
+      'Inbox'
+    ]
   },
   {
     title: 'Backgrounds',
     to: '/docs/backgrounds/blobs',
-    items: ['Blobs', 'Shapes']
+    items: ['Blobs', 'Shapes', 'Glow']
+  },
+  {
+    title: 'Scroll Effects',
+    to: '/docs/scroll/reveal',
+    items: ['Scroll Reveal', 'Scroll Stack', 'Scroll Background', 'Parallax', 'Scroll Steps']
   },
   {
     title: 'Forms',
@@ -113,6 +142,7 @@ const groups = [
     items: [
       'Form',
       'Input',
+      'Secret Input',
       'Textarea',
       'Tags Input',
       'Number Input',
@@ -132,13 +162,14 @@ const groups = [
       'Date Time Picker',
       'Color Picker',
       'Auth Form',
-      'File Upload'
+      'File Upload',
+      'Avatar Upload'
     ]
   },
   {
     title: 'Data',
     to: '/docs/data/table',
-    items: ['Table', 'File Explorer', 'Kanban', 'Filter Bar', 'Infinite Scroll']
+    items: ['Table', 'Chart', 'File Explorer', 'Kanban', 'Filter Bar', 'Infinite Scroll']
   },
   {
     title: 'Navigation',
@@ -164,11 +195,13 @@ const groups = [
       'Alert',
       'Banner',
       'Dialog',
+      'Confirm',
       'Drawer',
       'Tooltip',
       'Popover',
       'Skeleton',
       'Scroll To Top',
+      'Tour',
       'Accessibility',
       'Loading Indicator'
     ]
