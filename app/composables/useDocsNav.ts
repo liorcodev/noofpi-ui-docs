@@ -292,6 +292,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
     items: [
       { title: 'Table', slug: 'data/table' },
       {
+        title: 'Chart',
+        slug: 'data/chart',
+        versions: ['v1.23.0'],
+        added: '2026-12-23'
+      },
+      {
         title: 'File Explorer',
         slug: 'data/file-explorer',
         versions: ['v1.4.0', 'v1.4.1', 'v1.5.0', 'v1.6.0', 'v1.7.0', 'v1.8.0', 'v1.9.0'],
