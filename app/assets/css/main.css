@@ -2,6 +2,17 @@
 @import 'noofpi-ui';
 @source "../../../node_modules/noofpi-ui/src";
 
+/* `dark` follows the OS, and a `.dark` wrapper turns it on for one part of a live example */
+@custom-variant dark {
+  &:where(.dark, .dark *) {
+    @slot;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    @slot;
+  }
+}
+
 /* The `primary` color of the live examples follows the docs brand */
 :root {
   --ui-primary-50: var(--color-brand-50);

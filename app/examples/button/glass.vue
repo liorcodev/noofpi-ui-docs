@@ -1,18 +1,22 @@
+<script setup lang="ts">
+const colors = ['primary', 'secondary', 'success', 'info', 'warning', 'error', 'neutral'] as const;
+const variants = ['solid', 'soft', 'subtle', 'outline'] as const;
+</script>
+
 <template>
-  <div class="flex flex-col gap-4">
-    <div class="flex flex-wrap items-center gap-3">
-      <NButton glass label="Solid" />
-      <NButton glass variant="soft" label="Soft" />
-      <NButton glass variant="subtle" label="Subtle" />
-      <NButton glass variant="outline" label="Outline" />
+  <div class="flex flex-col gap-3">
+    <div v-for="variant in variants" :key="variant" class="flex flex-wrap gap-3">
+      <NButton
+        v-for="color in colors"
+        :key="color"
+        glass
+        :variant="variant"
+        :color="color"
+        :label="variant"
+      />
     </div>
-    <div
-      class="flex flex-wrap items-center gap-3 rounded-xl bg-linear-to-br from-violet-600 via-sky-500 to-amber-400 p-6"
-    >
-      <NButton glass label="Primary" />
-      <NButton glass color="success" label="Success" />
-      <NButton glass color="error" shape="pill" label="Error" />
-      <NButton glass color="neutral" icon="i-lucide-settings" aria-label="Settings" />
+    <div class="dark flex flex-wrap gap-3 rounded-xl bg-neutral-900 p-4">
+      <NButton v-for="color in colors" :key="color" glass :color="color" label="dark" />
     </div>
   </div>
 </template>
