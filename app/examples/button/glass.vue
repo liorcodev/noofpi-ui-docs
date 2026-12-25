@@ -5,18 +5,21 @@ const variants = ['solid', 'soft', 'subtle', 'outline'] as const;
 
 <template>
   <div class="flex flex-col gap-3">
-    <div v-for="variant in variants" :key="variant" class="flex flex-wrap gap-3">
-      <NButton
-        v-for="color in colors"
-        :key="color"
-        glass
-        :variant="variant"
-        :color="color"
-        :label="variant"
-      />
+    <div class="grid grid-cols-2 gap-3 px-4 sm:grid-cols-4">
+      <template v-for="color in colors" :key="color">
+        <NButton
+          v-for="variant in variants"
+          :key="variant"
+          glass
+          block
+          :variant="variant"
+          :color="color"
+          :label="variant"
+        />
+      </template>
     </div>
-    <div class="dark flex flex-wrap gap-3 rounded-xl bg-neutral-900 p-4">
-      <NButton v-for="color in colors" :key="color" glass :color="color" label="dark" />
+    <div class="dark grid grid-cols-2 gap-3 rounded-xl bg-neutral-900 p-4 sm:grid-cols-4">
+      <NButton v-for="color in colors" :key="color" glass block :color="color" label="dark" />
     </div>
   </div>
 </template>
