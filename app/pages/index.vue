@@ -105,7 +105,9 @@ const groups = [
       'Separator',
       'QR Code',
       'Chat',
-      'Empty State'
+      'Empty State',
+      'Icon',
+      'Config Provider'
     ]
   },
   {
@@ -116,6 +118,7 @@ const groups = [
       'Hero Page',
       'Section',
       'Header',
+      'Main',
       'Footer',
       'Dashboard',
       'Sidebar',
@@ -141,6 +144,7 @@ const groups = [
     to: '/docs/forms/form',
     items: [
       'Form',
+      'Form Field',
       'Input',
       'Secret Input',
       'Textarea',
@@ -192,8 +196,10 @@ const groups = [
     to: '/docs/feedback/toast',
     items: [
       'Toast',
+      'Toaster',
       'Alert',
       'Banner',
+      'Notice',
       'Dialog',
       'Confirm',
       'Drawer',
