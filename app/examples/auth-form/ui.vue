@@ -10,9 +10,10 @@ const fields: AuthField[] = [
 <template>
   <NAuthForm
     title="Sign in"
+    description="Welcome back."
     error="Wrong email or password."
     :fields="fields"
-    :ui="{ title: 'text-2xl', alert: 'text-center', submit: 'mt-5' }"
+    :ui="{ title: 'text-2xl', description: 'text-base', alert: 'text-center', submit: 'mt-5' }"
     class="mx-auto"
   />
 </template>

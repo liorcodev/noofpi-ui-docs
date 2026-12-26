@@ -476,6 +476,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         versions: ['v1.19.0'],
         added: '2026-12-20'
       },
+      {
+        title: 'Notice',
+        slug: 'feedback/notice',
+        versions: ['v1.26.0'],
+        added: '2026-12-26'
+      },
       { title: 'Drawer', slug: 'feedback/drawer' },
       {
         title: 'Tooltip',
