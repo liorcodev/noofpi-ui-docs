@@ -2,15 +2,14 @@
 import { toast } from 'noofpi-ui';
 import type { ToastVariant } from 'noofpi-ui';
 
-const variant = ref<ToastVariant>('outline');
 const variants: ToastVariant[] = ['accent', 'outline', 'soft', 'subtle', 'solid'];
 
-function show(next: ToastVariant) {
-  variant.value = next;
+function show(variant: ToastVariant) {
   toast.add({
-    title: next,
+    title: variant,
     description: 'Your changes were saved.',
     color: 'success',
+    variant,
     actions: [{ label: 'Undo' }]
   });
 }
@@ -27,6 +26,6 @@ function show(next: ToastVariant) {
       color="neutral"
       @click="show(item)"
     />
-    <NToaster :variant="variant" />
+    <NToaster />
   </div>
 </template>
