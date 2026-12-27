@@ -84,6 +84,7 @@ const groups = [
       'Status Badge',
       'Label',
       'Title',
+      'Brand',
       'Chip',
       'Status Icon',
       'Avatar',
