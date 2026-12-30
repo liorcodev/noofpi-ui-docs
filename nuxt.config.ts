@@ -11,7 +11,14 @@ export default defineNuxtConfig({
     baseURL: '/noofpi-ui-docs/',
     buildAssetsDir: 'assets',
     head: {
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/noofpi-ui-docs/favicon.svg' }]
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/noofpi-ui-docs/favicon.svg' }],
+      // Applies the saved or system color mode before first paint, under the key of `useTheme`
+      script: [
+        {
+          innerHTML:
+            "(function(){var m;try{m=localStorage.getItem('user-color-mode')}catch(e){}if(m==='dark'||(m!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})()"
+        }
+      ]
     }
   },
   fonts: {
@@ -28,7 +35,7 @@ export default defineNuxtConfig({
     build: {
       markdown: {
         highlight: {
-          theme: 'github-light',
+          theme: { default: 'github-light', dark: 'github-dark' },
           langs: [
             'ts',
             'typescript',
@@ -47,6 +54,8 @@ export default defineNuxtConfig({
     }
   },
   vite: {
+    // `noofpi-ui/countries` imports this CommonJS package
+    optimizeDeps: { include: ['i18n-iso-countries'] },
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     plugins: [tailwindcss() as any]
   }

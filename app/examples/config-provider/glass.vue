@@ -5,7 +5,7 @@ const page = ref(2);
 </script>
 
 <template>
-  <NConfigProvider :button="{ glass: true }">
+  <NConfigProvider :glass="{ enable: true }">
     <div class="flex flex-wrap items-center gap-6">
       <NButton label="Save" />
       <NSwitch v-model="on" label="Notifications" />

@@ -186,6 +186,18 @@ export const DOCS_NAV: DocsNavGroup[] = [
           'v1.8.0',
           'v1.9.0'
         ]
+      },
+      {
+        title: 'Theme Picker',
+        slug: 'components/theme-picker',
+        versions: ['v2.0.0'],
+        added: '2026-12-30'
+      },
+      {
+        title: 'Color Mode Picker',
+        slug: 'components/color-mode-picker',
+        versions: ['v2.0.0'],
+        added: '2026-12-30'
       }
     ]
   },
@@ -353,6 +365,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
         added: '2026-11-23'
       },
       { title: 'Number Input', slug: 'forms/number-input' },
+      {
+        title: 'Phone Input',
+        slug: 'forms/phone-input',
+        versions: ['v2.0.0'],
+        added: '2026-12-30'
+      },
       { title: 'Pin Input', slug: 'forms/pin-input' },
       { title: 'Checkbox', slug: 'forms/checkbox' },
       { title: 'Check Button', slug: 'forms/check-button' },
@@ -476,6 +494,12 @@ export const DOCS_NAV: DocsNavGroup[] = [
       },
       { title: 'Skeleton', slug: 'feedback/skeleton' },
       { title: 'Dialog', slug: 'feedback/dialog' },
+      {
+        title: 'Lightbox',
+        slug: 'feedback/lightbox',
+        versions: ['v2.0.0'],
+        added: '2026-12-30'
+      },
       {
         title: 'Confirm',
         slug: 'feedback/confirm',

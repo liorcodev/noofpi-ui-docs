@@ -2,16 +2,11 @@
 @import 'noofpi-ui';
 @source "../../../node_modules/noofpi-ui/src";
 
-/* `dark` follows the OS, and a `.dark` wrapper turns it on for one part of a live example */
-@custom-variant dark {
-  &:where(.dark, .dark *) {
-    @slot;
-  }
+/* `.dark` on `<html>` is set by `useTheme`, and a `.dark` wrapper turns it on for one part of a live example */
+@custom-variant dark (&:where(.dark, .dark *));
 
-  @media (prefers-color-scheme: dark) {
-    @slot;
-  }
-}
+/* The palettes of the demo themes (see plugins/color-theme.client.ts) */
+@source inline("bg-{sky,indigo,rose,amber,violet}-{50,100,200,300,400,500,600,700,800,900,950}");
 
 /* The `primary` color of the live examples follows the docs brand */
 :root {
@@ -64,6 +59,23 @@
   --code-line: #d0ddd6;
   --shadow: 0 1px 2px rgba(14, 26, 20, 0.04), 0 8px 24px -8px rgba(14, 26, 20, 0.1);
   --shadow-lg: 0 2px 4px rgba(14, 26, 20, 0.04), 0 24px 56px -16px rgba(14, 26, 20, 0.22);
+}
+
+:root.dark {
+  --canvas: #0b110e;
+  --subtle: #111a15;
+  --surface: #131d18;
+  --ink: #edf5f0;
+  --body: #c2d0c8;
+  --muted: #8a9b91;
+  --line: #223128;
+  --line-strong: #32453a;
+  --accent: var(--color-brand-400);
+  --accent-soft: rgba(76, 189, 143, 0.14);
+  --code-bg: #0f1713;
+  --code-line: #26382e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 56px -16px rgba(0, 0, 0, 0.6);
 }
 
 @theme inline {
