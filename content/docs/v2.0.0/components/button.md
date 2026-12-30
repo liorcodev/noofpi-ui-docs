@@ -44,7 +44,7 @@ To turn it on for many buttons at once, use the `button` prop of [NConfigProvide
 
 ## Sizes
 
-Seven sizes from `xxs` to `xxl`.
+Eight sizes from `xxs` to `xxl`.
 
 ::component-example{name="button/sizes"}
 ::
